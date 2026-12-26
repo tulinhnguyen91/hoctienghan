@@ -1,5 +1,5 @@
 {
- "goal": "Hoàn thành từ vựng + ngữ pháp TOPIK 1–2 trước 12/1/2027, TOPIK 3–4 trước 12/7/2027, TOPIK 5–6 trước 12/1/2028",
+ "goal": "Hoàn thành từ vựng + ngữ pháp TOPIK 1–2 trước 1/2/2027, TOPIK 3–4 trước 1/8/2027, TOPIK 5–6 trước 1/2/2028",
  "start": "2026-11-19",
  "links": {
   "listening": "https://topik.migii.net/vi/practice/topik-i/listening",
@@ -2201,6 +2201,410 @@
   {
    "day": 20,
    "date": "2026-12-08",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 1–4",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 1 Giới thiệu bản thân, Bài 2 Trường học và đồ vật, Bài 3 Sinh hoạt hằng ngày, Bài 4 Ngày và thứ (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: N + 입니다, N + 입니까?, N + 은/는, 여기, 거기, 저기, 이것, 그것, 저것, N + 이/가, N + 에 있습니다 / 없습니다, N + 이/가 아닙니다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 21,
+   "date": "2026-12-09",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 5–7",
+   "review": [
+    "bai-5",
+    "bai-6",
+    "bai-7"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 5 Thứ ngày tháng, Bài 6 Công việc trong ngày, Bài 7 Cuối tuần (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: 고유어 수사, 수 관형사 (1), V/A + 아/어요, N + 에 가다, 안 + V/A, V/A + 았/었, N + 하고, V + (으)ㅂ시다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 22,
+   "date": "2026-12-10",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 8–9",
+   "review": [
+    "bai-8",
+    "bai-9"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 8 Mua sắm P1, Bài 9 Ẩm thực (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: Giản lược nguyên âm 으, V + 고 싶다, 겠, V/A + 지 않다, V + (으)세요, N + (으)로",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 23,
+   "date": "2026-12-11",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 10–11",
+   "review": [
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 10 Nhà ở, Bài 11 Gia đình (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: V + (으)ㄹ래요, N + 도, 수 관형사 (2), 께서, V/A + (으)시, Giản lược ㄹ (ㄹ 탈락)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 24,
+   "date": "2026-12-12",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Tổng ôn Bài 1–11",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4",
+    "bai-5",
+    "bai-6",
+    "bai-7",
+    "bai-8",
+    "bai-9",
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm Ngữ pháp tổng hợp 2 lượt (Bài 1–11)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 25,
+   "date": "2026-12-13",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 1–4",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 1 Giới thiệu bản thân, Bài 2 Trường học và đồ vật, Bài 3 Sinh hoạt hằng ngày, Bài 4 Ngày và thứ (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: N + 입니다, N + 입니까?, N + 은/는, 여기, 거기, 저기, 이것, 그것, 저것, N + 이/가, N + 에 있습니다 / 없습니다, N + 이/가 아닙니다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 26,
+   "date": "2026-12-14",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 5–7",
+   "review": [
+    "bai-5",
+    "bai-6",
+    "bai-7"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 5 Thứ ngày tháng, Bài 6 Công việc trong ngày, Bài 7 Cuối tuần (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: 고유어 수사, 수 관형사 (1), V/A + 아/어요, N + 에 가다, 안 + V/A, V/A + 았/었, N + 하고, V + (으)ㅂ시다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 27,
+   "date": "2026-12-15",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 8–9",
+   "review": [
+    "bai-8",
+    "bai-9"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 8 Mua sắm P1, Bài 9 Ẩm thực (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: Giản lược nguyên âm 으, V + 고 싶다, 겠, V/A + 지 않다, V + (으)세요, N + (으)로",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 28,
+   "date": "2026-12-16",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 10–11",
+   "review": [
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 10 Nhà ở, Bài 11 Gia đình (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: V + (으)ㄹ래요, N + 도, 수 관형사 (2), 께서, V/A + (으)시, Giản lược ㄹ (ㄹ 탈락)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 29,
+   "date": "2026-12-17",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Tổng ôn Bài 1–11",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4",
+    "bai-5",
+    "bai-6",
+    "bai-7",
+    "bai-8",
+    "bai-9",
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm Ngữ pháp tổng hợp 2 lượt (Bài 1–11)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 30,
+   "date": "2026-12-18",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 1–4",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 1 Giới thiệu bản thân, Bài 2 Trường học và đồ vật, Bài 3 Sinh hoạt hằng ngày, Bài 4 Ngày và thứ (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: N + 입니다, N + 입니까?, N + 은/는, 여기, 거기, 저기, 이것, 그것, 저것, N + 이/가, N + 에 있습니다 / 없습니다, N + 이/가 아닙니다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 31,
+   "date": "2026-12-19",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 5–7",
+   "review": [
+    "bai-5",
+    "bai-6",
+    "bai-7"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 5 Thứ ngày tháng, Bài 6 Công việc trong ngày, Bài 7 Cuối tuần (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: 고유어 수사, 수 관형사 (1), V/A + 아/어요, N + 에 가다, 안 + V/A, V/A + 았/었, N + 하고, V + (으)ㅂ시다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 32,
+   "date": "2026-12-20",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 8–9",
+   "review": [
+    "bai-8",
+    "bai-9"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 8 Mua sắm P1, Bài 9 Ẩm thực (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: Giản lược nguyên âm 으, V + 고 싶다, 겠, V/A + 지 않다, V + (으)세요, N + (으)로",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 33,
+   "date": "2026-12-21",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 10–11",
+   "review": [
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 10 Nhà ở, Bài 11 Gia đình (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: V + (으)ㄹ래요, N + 도, 수 관형사 (2), 께서, V/A + (으)시, Giản lược ㄹ (ㄹ 탈락)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 34,
+   "date": "2026-12-22",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Tổng ôn Bài 1–11",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4",
+    "bai-5",
+    "bai-6",
+    "bai-7",
+    "bai-8",
+    "bai-9",
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm Ngữ pháp tổng hợp 2 lượt (Bài 1–11)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 35,
+   "date": "2026-12-23",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 1–4",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 1 Giới thiệu bản thân, Bài 2 Trường học và đồ vật, Bài 3 Sinh hoạt hằng ngày, Bài 4 Ngày và thứ (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: N + 입니다, N + 입니까?, N + 은/는, 여기, 거기, 저기, 이것, 그것, 저것, N + 이/가, N + 에 있습니다 / 없습니다, N + 이/가 아닙니다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 36,
+   "date": "2026-12-24",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 5–7",
+   "review": [
+    "bai-5",
+    "bai-6",
+    "bai-7"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 5 Thứ ngày tháng, Bài 6 Công việc trong ngày, Bài 7 Cuối tuần (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: 고유어 수사, 수 관형사 (1), V/A + 아/어요, N + 에 가다, 안 + V/A, V/A + 았/었, N + 하고, V + (으)ㅂ시다",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 37,
+   "date": "2026-12-25",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 8–9",
+   "review": [
+    "bai-8",
+    "bai-9"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 8 Mua sắm P1, Bài 9 Ẩm thực (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: Giản lược nguyên âm 으, V + 고 싶다, 겠, V/A + 지 않다, V + (으)세요, N + (으)로",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 38,
+   "date": "2026-12-26",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Ôn tập: Bài 10–11",
+   "review": [
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm lại Flashcard + Luyện từ + Ngữ pháp của Bài 10 Nhà ở, Bài 11 Gia đình (ưu tiên dạng hay sai)",
+    "Đặt 5 câu, mỗi câu dùng 1 mẫu: V + (으)ㄹ래요, N + 도, 수 관형사 (2), 께서, V/A + (으)시, Giản lược ㄹ (ㄹ 탈락)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 39,
+   "date": "2026-12-27",
+   "type": "review",
+   "mock": false,
+   "level": 1,
+   "title": "Tổng ôn Bài 1–11",
+   "review": [
+    "bai-1",
+    "bai-2",
+    "bai-3",
+    "bai-4",
+    "bai-5",
+    "bai-6",
+    "bai-7",
+    "bai-8",
+    "bai-9",
+    "bai-10",
+    "bai-11"
+   ],
+   "tasks": [
+    "Vào Ôn tập: ôn hết từ sắp quên và từ hay sai",
+    "Làm Ngữ pháp tổng hợp 2 lượt (Bài 1–11)",
+    "Nộp bài: Copy kết quả rồi dán cho Claude chấm"
+   ]
+  },
+  {
+   "day": 40,
+   "date": "2026-12-28",
    "type": "learn",
    "id": "bai-12",
    "lesson": "Bài 12",
@@ -2480,8 +2884,8 @@
    }
   },
   {
-   "day": 21,
-   "date": "2026-12-09",
+   "day": 41,
+   "date": "2026-12-29",
    "type": "learn",
    "id": "bai-13",
    "lesson": "Bài 13",
@@ -2761,8 +3165,8 @@
    }
   },
   {
-   "day": 22,
-   "date": "2026-12-10",
+   "day": 42,
+   "date": "2026-12-30",
    "type": "learn",
    "id": "bai-14",
    "lesson": "Bài 14",
@@ -3022,8 +3426,8 @@
    }
   },
   {
-   "day": 23,
-   "date": "2026-12-11",
+   "day": 43,
+   "date": "2026-12-31",
    "type": "learn",
    "id": "bai-15",
    "lesson": "Bài 15",
@@ -3368,8 +3772,8 @@
    }
   },
   {
-   "day": 24,
-   "date": "2026-12-12",
+   "day": 44,
+   "date": "2027-01-01",
    "type": "learn",
    "id": "bai-16",
    "lesson": "Bài 16",
@@ -3649,8 +4053,8 @@
    }
   },
   {
-   "day": 25,
-   "date": "2026-12-13",
+   "day": 45,
+   "date": "2027-01-02",
    "type": "review",
    "title": "Ôn tập cấp 1 + thi thử",
    "tasks": [
@@ -3677,8 +4081,8 @@
    "level": 1
   },
   {
-   "day": 26,
-   "date": "2026-12-14",
+   "day": 46,
+   "date": "2027-01-03",
    "type": "learn",
    "id": "bai-17",
    "lesson": "Bài 17",
@@ -3943,8 +4347,8 @@
    }
   },
   {
-   "day": 27,
-   "date": "2026-12-15",
+   "day": 47,
+   "date": "2027-01-04",
    "type": "learn",
    "id": "bai-18",
    "lesson": "Bài 18",
@@ -4098,8 +4502,8 @@
    }
   },
   {
-   "day": 28,
-   "date": "2026-12-16",
+   "day": 48,
+   "date": "2027-01-05",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Gặp gỡ · Cuộc hẹn (phần 1/2)",
@@ -4117,8 +4521,8 @@
    "level": 2
   },
   {
-   "day": 29,
-   "date": "2026-12-17",
+   "day": 49,
+   "date": "2027-01-06",
    "type": "learn",
    "id": "bai-19",
    "lesson": "Bài 19",
@@ -4266,8 +4670,8 @@
    }
   },
   {
-   "day": 30,
-   "date": "2026-12-18",
+   "day": 50,
+   "date": "2027-01-07",
    "type": "learn",
    "id": "bai-20",
    "lesson": "Bài 20",
@@ -4421,8 +4825,8 @@
    }
   },
   {
-   "day": 31,
-   "date": "2026-12-19",
+   "day": 51,
+   "date": "2027-01-08",
    "type": "review",
    "mock": true,
    "title": "Ôn tập + thi thử: Cuộc hẹn (phần 2/2) · Mua sắm P2 (phần 1/2)",
@@ -4440,8 +4844,8 @@
    "level": 2
   },
   {
-   "day": 32,
-   "date": "2026-12-20",
+   "day": 52,
+   "date": "2027-01-09",
    "type": "learn",
    "id": "bai-21",
    "lesson": "Bài 21",
@@ -4589,8 +4993,8 @@
    }
   },
   {
-   "day": 33,
-   "date": "2026-12-21",
+   "day": 53,
+   "date": "2027-01-10",
    "type": "learn",
    "id": "bai-22",
    "lesson": "Bài 22",
@@ -4840,8 +5244,8 @@
    }
   },
   {
-   "day": 34,
-   "date": "2026-12-22",
+   "day": 54,
+   "date": "2027-01-11",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Mua sắm P2 (phần 2/2) · Bệnh viện",
@@ -4859,8 +5263,8 @@
    "level": 2
   },
   {
-   "day": 35,
-   "date": "2026-12-23",
+   "day": 55,
+   "date": "2027-01-12",
    "type": "learn",
    "id": "bai-23",
    "lesson": "Bài 23",
@@ -5095,8 +5499,8 @@
    }
   },
   {
-   "day": 36,
-   "date": "2026-12-24",
+   "day": 56,
+   "date": "2027-01-13",
    "type": "learn",
    "id": "bai-24",
    "lesson": "Bài 24",
@@ -5281,8 +5685,8 @@
    }
   },
   {
-   "day": 37,
-   "date": "2026-12-25",
+   "day": 57,
+   "date": "2027-01-14",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Bệnh viện · Thư tín",
@@ -5300,8 +5704,8 @@
    "level": 2
   },
   {
-   "day": 38,
-   "date": "2026-12-26",
+   "day": 58,
+   "date": "2027-01-15",
    "type": "learn",
    "id": "bai-25",
    "lesson": "Bài 25",
@@ -5470,8 +5874,8 @@
    }
   },
   {
-   "day": 39,
-   "date": "2026-12-27",
+   "day": 59,
+   "date": "2027-01-16",
    "type": "learn",
    "id": "bai-26",
    "lesson": "Bài 26",
@@ -5634,8 +6038,8 @@
    }
   },
   {
-   "day": 40,
-   "date": "2026-12-28",
+   "day": 60,
+   "date": "2027-01-17",
    "type": "review",
    "mock": true,
    "title": "Ôn tập + thi thử: Giao thông P2 (phần 1/2) · Giao thông P2 (phần 2/2)",
@@ -5653,8 +6057,8 @@
    "level": 2
   },
   {
-   "day": 41,
-   "date": "2026-12-29",
+   "day": 61,
+   "date": "2027-01-18",
    "type": "learn",
    "id": "bai-27",
    "lesson": "Bài 27",
@@ -5904,8 +6308,8 @@
    }
   },
   {
-   "day": 42,
-   "date": "2026-12-30",
+   "day": 62,
+   "date": "2027-01-19",
    "type": "learn",
    "id": "bai-28",
    "lesson": "Bài 28",
@@ -6064,8 +6468,8 @@
    }
   },
   {
-   "day": 43,
-   "date": "2026-12-31",
+   "day": 63,
+   "date": "2027-01-20",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Điện thoại liên lạc P2 · Phim ảnh (phần 1/2)",
@@ -6083,8 +6487,8 @@
    "level": 2
   },
   {
-   "day": 44,
-   "date": "2027-01-01",
+   "day": 64,
+   "date": "2027-01-21",
    "type": "learn",
    "id": "bai-29",
    "lesson": "Bài 29",
@@ -6242,8 +6646,8 @@
    }
   },
   {
-   "day": 45,
-   "date": "2027-01-02",
+   "day": 65,
+   "date": "2027-01-22",
    "type": "learn",
    "id": "bai-30",
    "lesson": "Bài 30",
@@ -6498,8 +6902,8 @@
    }
   },
   {
-   "day": 46,
-   "date": "2027-01-03",
+   "day": 66,
+   "date": "2027-01-23",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Phim ảnh (phần 2/2) · Ngày nghỉ",
@@ -6517,8 +6921,8 @@
    "level": 2
   },
   {
-   "day": 47,
-   "date": "2027-01-04",
+   "day": 67,
+   "date": "2027-01-24",
    "type": "learn",
    "id": "bai-31",
    "lesson": "Bài 31",
@@ -6743,8 +7147,8 @@
    }
   },
   {
-   "day": 48,
-   "date": "2027-01-05",
+   "day": 68,
+   "date": "2027-01-25",
    "type": "learn",
    "id": "bai-32",
    "lesson": "Bài 32",
@@ -6954,8 +7358,8 @@
    }
   },
   {
-   "day": 49,
-   "date": "2027-01-06",
+   "day": 69,
+   "date": "2027-01-26",
    "type": "review",
    "mock": true,
    "title": "Ôn tập + thi thử: Ngoại hình · Du lịch",
@@ -6973,8 +7377,8 @@
    "level": 2
   },
   {
-   "day": 50,
-   "date": "2027-01-07",
+   "day": 70,
+   "date": "2027-01-27",
    "type": "learn",
    "id": "bai-33",
    "lesson": "Bài 33",
@@ -7154,8 +7558,8 @@
    }
   },
   {
-   "day": 51,
-   "date": "2027-01-08",
+   "day": 71,
+   "date": "2027-01-28",
    "type": "learn",
    "id": "bai-34",
    "lesson": "Bài 34",
@@ -7380,8 +7784,8 @@
    }
   },
   {
-   "day": 52,
-   "date": "2027-01-09",
+   "day": 72,
+   "date": "2027-01-29",
    "type": "review",
    "mock": false,
    "title": "Ôn tập: Nơi công cộng · Đô thị",
@@ -7399,8 +7803,8 @@
    "level": 2
   },
   {
-   "day": 53,
-   "date": "2027-01-10",
+   "day": 73,
+   "date": "2027-01-30",
    "type": "learn",
    "id": "bai-35",
    "lesson": "Bài 35",
@@ -7670,8 +8074,8 @@
    }
   },
   {
-   "day": 54,
-   "date": "2027-01-11",
+   "day": 74,
+   "date": "2027-01-31",
    "type": "learn",
    "id": "bai-36",
    "lesson": "Bài 36",
@@ -7916,8 +8320,8 @@
    }
   },
   {
-   "day": 55,
-   "date": "2027-01-12",
+   "day": 75,
+   "date": "2027-02-01",
    "type": "review",
    "mock": true,
    "title": "Tổng ôn TOPIK 1–2 + thi thử",
@@ -7934,8 +8338,8 @@
    "level": 2
   },
   {
-   "day": 56,
-   "date": "2027-01-13",
+   "day": 76,
+   "date": "2027-02-02",
    "type": "learn",
    "id": "bai-37",
    "lesson": "Bài 37",
@@ -8053,8 +8457,8 @@
    }
   },
   {
-   "day": 57,
-   "date": "2027-01-14",
+   "day": 77,
+   "date": "2027-02-03",
    "type": "learn",
    "id": "bai-38",
    "lesson": "Bài 38",
@@ -8172,8 +8576,8 @@
    }
   },
   {
-   "day": 58,
-   "date": "2027-01-15",
+   "day": 78,
+   "date": "2027-02-04",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -8192,8 +8596,8 @@
    ]
   },
   {
-   "day": 59,
-   "date": "2027-01-16",
+   "day": 79,
+   "date": "2027-02-05",
    "type": "learn",
    "id": "bai-39",
    "lesson": "Bài 39",
@@ -8311,8 +8715,8 @@
    }
   },
   {
-   "day": 60,
-   "date": "2027-01-17",
+   "day": 80,
+   "date": "2027-02-06",
    "type": "learn",
    "id": "bai-40",
    "lesson": "Bài 40",
@@ -8425,8 +8829,8 @@
    }
   },
   {
-   "day": 61,
-   "date": "2027-01-18",
+   "day": 81,
+   "date": "2027-02-07",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -8445,8 +8849,8 @@
    ]
   },
   {
-   "day": 62,
-   "date": "2027-01-19",
+   "day": 82,
+   "date": "2027-02-08",
    "type": "learn",
    "id": "bai-41",
    "lesson": "Bài 41",
@@ -8564,8 +8968,8 @@
    }
   },
   {
-   "day": 63,
-   "date": "2027-01-20",
+   "day": 83,
+   "date": "2027-02-09",
    "type": "learn",
    "id": "bai-42",
    "lesson": "Bài 42",
@@ -8678,8 +9082,8 @@
    }
   },
   {
-   "day": 64,
-   "date": "2027-01-21",
+   "day": 84,
+   "date": "2027-02-10",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -8698,8 +9102,8 @@
    ]
   },
   {
-   "day": 65,
-   "date": "2027-01-22",
+   "day": 85,
+   "date": "2027-02-11",
    "type": "learn",
    "id": "bai-43",
    "lesson": "Bài 43",
@@ -8797,8 +9201,8 @@
    }
   },
   {
-   "day": 66,
-   "date": "2027-01-23",
+   "day": 86,
+   "date": "2027-02-12",
    "type": "learn",
    "id": "bai-44",
    "lesson": "Bài 44",
@@ -8896,8 +9300,8 @@
    }
   },
   {
-   "day": 67,
-   "date": "2027-01-24",
+   "day": 87,
+   "date": "2027-02-13",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -8916,8 +9320,8 @@
    ]
   },
   {
-   "day": 68,
-   "date": "2027-01-25",
+   "day": 88,
+   "date": "2027-02-14",
    "type": "learn",
    "id": "bai-45",
    "lesson": "Bài 45",
@@ -9015,8 +9419,8 @@
    }
   },
   {
-   "day": 69,
-   "date": "2027-01-26",
+   "day": 89,
+   "date": "2027-02-15",
    "type": "learn",
    "id": "bai-46",
    "lesson": "Bài 46",
@@ -9134,8 +9538,8 @@
    }
   },
   {
-   "day": 70,
-   "date": "2027-01-27",
+   "day": 90,
+   "date": "2027-02-16",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -9154,8 +9558,8 @@
    ]
   },
   {
-   "day": 71,
-   "date": "2027-01-28",
+   "day": 91,
+   "date": "2027-02-17",
    "type": "learn",
    "id": "bai-47",
    "lesson": "Bài 47",
@@ -9273,8 +9677,8 @@
    }
   },
   {
-   "day": 72,
-   "date": "2027-01-29",
+   "day": 92,
+   "date": "2027-02-18",
    "type": "learn",
    "id": "bai-48",
    "lesson": "Bài 48",
@@ -9392,8 +9796,8 @@
    }
   },
   {
-   "day": 73,
-   "date": "2027-01-30",
+   "day": 93,
+   "date": "2027-02-19",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -9412,8 +9816,8 @@
    ]
   },
   {
-   "day": 74,
-   "date": "2027-01-31",
+   "day": 94,
+   "date": "2027-02-20",
    "type": "learn",
    "id": "bai-49",
    "lesson": "Bài 49",
@@ -9526,8 +9930,8 @@
    }
   },
   {
-   "day": 75,
-   "date": "2027-02-01",
+   "day": 95,
+   "date": "2027-02-21",
    "type": "learn",
    "id": "bai-50",
    "lesson": "Bài 50",
@@ -9638,8 +10042,8 @@
    }
   },
   {
-   "day": 76,
-   "date": "2027-02-02",
+   "day": 96,
+   "date": "2027-02-22",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -9658,8 +10062,8 @@
    ]
   },
   {
-   "day": 77,
-   "date": "2027-02-03",
+   "day": 97,
+   "date": "2027-02-23",
    "type": "learn",
    "id": "bai-51",
    "lesson": "Bài 51",
@@ -9772,8 +10176,8 @@
    }
   },
   {
-   "day": 78,
-   "date": "2027-02-04",
+   "day": 98,
+   "date": "2027-02-24",
    "type": "learn",
    "id": "bai-52",
    "lesson": "Bài 52",
@@ -9886,8 +10290,8 @@
    }
   },
   {
-   "day": 79,
-   "date": "2027-02-05",
+   "day": 99,
+   "date": "2027-02-25",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -9906,8 +10310,8 @@
    ]
   },
   {
-   "day": 80,
-   "date": "2027-02-06",
+   "day": 100,
+   "date": "2027-02-26",
    "type": "learn",
    "id": "bai-53",
    "lesson": "Bài 53",
@@ -10020,8 +10424,8 @@
    }
   },
   {
-   "day": 81,
-   "date": "2027-02-07",
+   "day": 101,
+   "date": "2027-02-27",
    "type": "learn",
    "id": "bai-54",
    "lesson": "Bài 54",
@@ -10134,8 +10538,8 @@
    }
   },
   {
-   "day": 82,
-   "date": "2027-02-08",
+   "day": 102,
+   "date": "2027-02-28",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -10154,8 +10558,8 @@
    ]
   },
   {
-   "day": 83,
-   "date": "2027-02-09",
+   "day": 103,
+   "date": "2027-03-01",
    "type": "learn",
    "id": "bai-55",
    "lesson": "Bài 55",
@@ -10248,8 +10652,8 @@
    }
   },
   {
-   "day": 84,
-   "date": "2027-02-10",
+   "day": 104,
+   "date": "2027-03-02",
    "type": "learn",
    "id": "bai-56",
    "lesson": "Bài 56",
@@ -10342,8 +10746,8 @@
    }
   },
   {
-   "day": 85,
-   "date": "2027-02-11",
+   "day": 105,
+   "date": "2027-03-03",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -10362,8 +10766,8 @@
    ]
   },
   {
-   "day": 86,
-   "date": "2027-02-12",
+   "day": 106,
+   "date": "2027-03-04",
    "type": "learn",
    "id": "bai-57",
    "lesson": "Bài 57",
@@ -10456,8 +10860,8 @@
    }
   },
   {
-   "day": 87,
-   "date": "2027-02-13",
+   "day": 107,
+   "date": "2027-03-05",
    "type": "learn",
    "id": "bai-58",
    "lesson": "Bài 58",
@@ -10550,8 +10954,8 @@
    }
   },
   {
-   "day": 88,
-   "date": "2027-02-14",
+   "day": 108,
+   "date": "2027-03-06",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -10570,8 +10974,8 @@
    ]
   },
   {
-   "day": 89,
-   "date": "2027-02-15",
+   "day": 109,
+   "date": "2027-03-07",
    "type": "learn",
    "id": "bai-59",
    "lesson": "Bài 59",
@@ -10664,8 +11068,8 @@
    }
   },
   {
-   "day": 90,
-   "date": "2027-02-16",
+   "day": 110,
+   "date": "2027-03-08",
    "type": "learn",
    "id": "bai-60",
    "lesson": "Bài 60",
@@ -10763,8 +11167,8 @@
    }
   },
   {
-   "day": 91,
-   "date": "2027-02-17",
+   "day": 111,
+   "date": "2027-03-09",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -10783,8 +11187,8 @@
    ]
   },
   {
-   "day": 92,
-   "date": "2027-02-18",
+   "day": 112,
+   "date": "2027-03-10",
    "type": "learn",
    "id": "bai-61",
    "lesson": "Bài 61",
@@ -10877,8 +11281,8 @@
    }
   },
   {
-   "day": 93,
-   "date": "2027-02-19",
+   "day": 113,
+   "date": "2027-03-11",
    "type": "learn",
    "id": "bai-62",
    "lesson": "Bài 62",
@@ -10991,8 +11395,8 @@
    }
   },
   {
-   "day": 94,
-   "date": "2027-02-20",
+   "day": 114,
+   "date": "2027-03-12",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -11011,8 +11415,8 @@
    ]
   },
   {
-   "day": 95,
-   "date": "2027-02-21",
+   "day": 115,
+   "date": "2027-03-13",
    "type": "learn",
    "id": "bai-63",
    "lesson": "Bài 63",
@@ -11123,8 +11527,8 @@
    }
   },
   {
-   "day": 96,
-   "date": "2027-02-22",
+   "day": 116,
+   "date": "2027-03-14",
    "type": "learn",
    "id": "bai-64",
    "lesson": "Bài 64",
@@ -11237,8 +11641,8 @@
    }
   },
   {
-   "day": 97,
-   "date": "2027-02-23",
+   "day": 117,
+   "date": "2027-03-15",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -11257,8 +11661,8 @@
    ]
   },
   {
-   "day": 98,
-   "date": "2027-02-24",
+   "day": 118,
+   "date": "2027-03-16",
    "type": "learn",
    "id": "bai-65",
    "lesson": "Bài 65",
@@ -11356,8 +11760,8 @@
    }
   },
   {
-   "day": 99,
-   "date": "2027-02-25",
+   "day": 119,
+   "date": "2027-03-17",
    "type": "learn",
    "id": "bai-66",
    "lesson": "Bài 66",
@@ -11455,8 +11859,8 @@
    }
   },
   {
-   "day": 100,
-   "date": "2027-02-26",
+   "day": 120,
+   "date": "2027-03-18",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -11475,8 +11879,8 @@
    ]
   },
   {
-   "day": 101,
-   "date": "2027-02-27",
+   "day": 121,
+   "date": "2027-03-19",
    "type": "learn",
    "id": "bai-67",
    "lesson": "Bài 67",
@@ -11569,8 +11973,8 @@
    }
   },
   {
-   "day": 102,
-   "date": "2027-02-28",
+   "day": 122,
+   "date": "2027-03-20",
    "type": "learn",
    "id": "bai-68",
    "lesson": "Bài 68",
@@ -11668,8 +12072,8 @@
    }
   },
   {
-   "day": 103,
-   "date": "2027-03-01",
+   "day": 123,
+   "date": "2027-03-21",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -11688,8 +12092,8 @@
    ]
   },
   {
-   "day": 104,
-   "date": "2027-03-02",
+   "day": 124,
+   "date": "2027-03-22",
    "type": "learn",
    "id": "bai-69",
    "lesson": "Bài 69",
@@ -11807,8 +12211,8 @@
    }
   },
   {
-   "day": 105,
-   "date": "2027-03-03",
+   "day": 125,
+   "date": "2027-03-23",
    "type": "learn",
    "id": "bai-70",
    "lesson": "Bài 70",
@@ -11926,8 +12330,8 @@
    }
   },
   {
-   "day": 106,
-   "date": "2027-03-04",
+   "day": 126,
+   "date": "2027-03-24",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -11946,8 +12350,8 @@
    ]
   },
   {
-   "day": 107,
-   "date": "2027-03-05",
+   "day": 127,
+   "date": "2027-03-25",
    "type": "learn",
    "id": "bai-71",
    "lesson": "Bài 71",
@@ -12065,8 +12469,8 @@
    }
   },
   {
-   "day": 108,
-   "date": "2027-03-06",
+   "day": 128,
+   "date": "2027-03-26",
    "type": "learn",
    "id": "bai-72",
    "lesson": "Bài 72",
@@ -12179,8 +12583,8 @@
    }
   },
   {
-   "day": 109,
-   "date": "2027-03-07",
+   "day": 129,
+   "date": "2027-03-27",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -12199,8 +12603,8 @@
    ]
   },
   {
-   "day": 110,
-   "date": "2027-03-08",
+   "day": 130,
+   "date": "2027-03-28",
    "type": "learn",
    "id": "bai-73",
    "lesson": "Bài 73",
@@ -12313,8 +12717,8 @@
    }
   },
   {
-   "day": 111,
-   "date": "2027-03-09",
+   "day": 131,
+   "date": "2027-03-29",
    "type": "learn",
    "id": "bai-74",
    "lesson": "Bài 74",
@@ -12422,8 +12826,8 @@
    }
   },
   {
-   "day": 112,
-   "date": "2027-03-10",
+   "day": 132,
+   "date": "2027-03-30",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -12442,8 +12846,8 @@
    ]
   },
   {
-   "day": 113,
-   "date": "2027-03-11",
+   "day": 133,
+   "date": "2027-03-31",
    "type": "learn",
    "id": "bai-75",
    "lesson": "Bài 75",
@@ -12556,8 +12960,8 @@
    }
   },
   {
-   "day": 114,
-   "date": "2027-03-12",
+   "day": 134,
+   "date": "2027-04-01",
    "type": "learn",
    "id": "bai-76",
    "lesson": "Bài 76",
@@ -12660,8 +13064,8 @@
    }
   },
   {
-   "day": 115,
-   "date": "2027-03-13",
+   "day": 135,
+   "date": "2027-04-02",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -12680,8 +13084,8 @@
    ]
   },
   {
-   "day": 116,
-   "date": "2027-03-14",
+   "day": 136,
+   "date": "2027-04-03",
    "type": "learn",
    "id": "bai-77",
    "lesson": "Bài 77",
@@ -12787,8 +13191,8 @@
    }
   },
   {
-   "day": 117,
-   "date": "2027-03-15",
+   "day": 137,
+   "date": "2027-04-04",
    "type": "learn",
    "id": "bai-78",
    "lesson": "Bài 78",
@@ -12891,8 +13295,8 @@
    }
   },
   {
-   "day": 118,
-   "date": "2027-03-16",
+   "day": 138,
+   "date": "2027-04-05",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -12911,8 +13315,8 @@
    ]
   },
   {
-   "day": 119,
-   "date": "2027-03-17",
+   "day": 139,
+   "date": "2027-04-06",
    "type": "learn",
    "id": "bai-79",
    "lesson": "Bài 79",
@@ -13010,8 +13414,8 @@
    }
   },
   {
-   "day": 120,
-   "date": "2027-03-18",
+   "day": 140,
+   "date": "2027-04-07",
    "type": "learn",
    "id": "bai-80",
    "lesson": "Bài 80",
@@ -13114,8 +13518,8 @@
    }
   },
   {
-   "day": 121,
-   "date": "2027-03-19",
+   "day": 141,
+   "date": "2027-04-08",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -13134,8 +13538,8 @@
    ]
   },
   {
-   "day": 122,
-   "date": "2027-03-20",
+   "day": 142,
+   "date": "2027-04-09",
    "type": "learn",
    "id": "bai-81",
    "lesson": "Bài 81",
@@ -13233,8 +13637,8 @@
    }
   },
   {
-   "day": 123,
-   "date": "2027-03-21",
+   "day": 143,
+   "date": "2027-04-10",
    "type": "learn",
    "id": "bai-82",
    "lesson": "Bài 82",
@@ -13337,8 +13741,8 @@
    }
   },
   {
-   "day": 124,
-   "date": "2027-03-22",
+   "day": 144,
+   "date": "2027-04-11",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -13357,8 +13761,8 @@
    ]
   },
   {
-   "day": 125,
-   "date": "2027-03-23",
+   "day": 145,
+   "date": "2027-04-12",
    "type": "learn",
    "id": "bai-83",
    "lesson": "Bài 83",
@@ -13456,8 +13860,8 @@
    }
   },
   {
-   "day": 126,
-   "date": "2027-03-24",
+   "day": 146,
+   "date": "2027-04-13",
    "type": "learn",
    "id": "bai-84",
    "lesson": "Bài 84",
@@ -13560,8 +13964,8 @@
    }
   },
   {
-   "day": 127,
-   "date": "2027-03-25",
+   "day": 147,
+   "date": "2027-04-14",
    "type": "review",
    "mock": true,
    "level": 3,
@@ -13580,8 +13984,8 @@
    ]
   },
   {
-   "day": 128,
-   "date": "2027-03-26",
+   "day": 148,
+   "date": "2027-04-15",
    "type": "learn",
    "id": "bai-85",
    "lesson": "Bài 85",
@@ -13684,8 +14088,8 @@
    }
   },
   {
-   "day": 129,
-   "date": "2027-03-27",
+   "day": 149,
+   "date": "2027-04-16",
    "type": "learn",
    "id": "bai-86",
    "lesson": "Bài 86",
@@ -13788,8 +14192,8 @@
    }
   },
   {
-   "day": 130,
-   "date": "2027-03-28",
+   "day": 150,
+   "date": "2027-04-17",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -13808,8 +14212,8 @@
    ]
   },
   {
-   "day": 131,
-   "date": "2027-03-29",
+   "day": 151,
+   "date": "2027-04-18",
    "type": "learn",
    "id": "bai-87",
    "lesson": "Bài 87",
@@ -13912,8 +14316,8 @@
    }
   },
   {
-   "day": 132,
-   "date": "2027-03-30",
+   "day": 152,
+   "date": "2027-04-19",
    "type": "learn",
    "id": "bai-88",
    "lesson": "Bài 88",
@@ -14001,8 +14405,8 @@
    }
   },
   {
-   "day": 133,
-   "date": "2027-03-31",
+   "day": 153,
+   "date": "2027-04-20",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -14021,8 +14425,8 @@
    ]
   },
   {
-   "day": 134,
-   "date": "2027-04-01",
+   "day": 154,
+   "date": "2027-04-21",
    "type": "learn",
    "id": "bai-89",
    "lesson": "Bài 89",
@@ -14105,8 +14509,8 @@
    }
   },
   {
-   "day": 135,
-   "date": "2027-04-02",
+   "day": 155,
+   "date": "2027-04-22",
    "type": "learn",
    "id": "bai-90",
    "lesson": "Bài 90",
@@ -14192,8 +14596,8 @@
    }
   },
   {
-   "day": 136,
-   "date": "2027-04-03",
+   "day": 156,
+   "date": "2027-04-23",
    "type": "review",
    "mock": false,
    "level": 3,
@@ -14212,8 +14616,8 @@
    ]
   },
   {
-   "day": 137,
-   "date": "2027-04-04",
+   "day": 157,
+   "date": "2027-04-24",
    "type": "learn",
    "id": "bai-91",
    "lesson": "Bài 91",
@@ -14311,8 +14715,8 @@
    }
   },
   {
-   "day": 138,
-   "date": "2027-04-05",
+   "day": 158,
+   "date": "2027-04-25",
    "type": "learn",
    "id": "bai-92",
    "lesson": "Bài 92",
@@ -14410,8 +14814,8 @@
    }
   },
   {
-   "day": 139,
-   "date": "2027-04-06",
+   "day": 159,
+   "date": "2027-04-26",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -14430,8 +14834,8 @@
    ]
   },
   {
-   "day": 140,
-   "date": "2027-04-07",
+   "day": 160,
+   "date": "2027-04-27",
    "type": "learn",
    "id": "bai-93",
    "lesson": "Bài 93",
@@ -14529,8 +14933,8 @@
    }
   },
   {
-   "day": 141,
-   "date": "2027-04-08",
+   "day": 161,
+   "date": "2027-04-28",
    "type": "learn",
    "id": "bai-94",
    "lesson": "Bài 94",
@@ -14626,8 +15030,8 @@
    }
   },
   {
-   "day": 142,
-   "date": "2027-04-09",
+   "day": 162,
+   "date": "2027-04-29",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -14646,8 +15050,8 @@
    ]
   },
   {
-   "day": 143,
-   "date": "2027-04-10",
+   "day": 163,
+   "date": "2027-04-30",
    "type": "learn",
    "id": "bai-95",
    "lesson": "Bài 95",
@@ -14750,8 +15154,8 @@
    }
   },
   {
-   "day": 144,
-   "date": "2027-04-11",
+   "day": 164,
+   "date": "2027-05-01",
    "type": "learn",
    "id": "bai-96",
    "lesson": "Bài 96",
@@ -14854,8 +15258,8 @@
    }
   },
   {
-   "day": 145,
-   "date": "2027-04-12",
+   "day": 165,
+   "date": "2027-05-02",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -14874,8 +15278,8 @@
    ]
   },
   {
-   "day": 146,
-   "date": "2027-04-13",
+   "day": 166,
+   "date": "2027-05-03",
    "type": "learn",
    "id": "bai-97",
    "lesson": "Bài 97",
@@ -14978,8 +15382,8 @@
    }
   },
   {
-   "day": 147,
-   "date": "2027-04-14",
+   "day": 167,
+   "date": "2027-05-04",
    "type": "learn",
    "id": "bai-98",
    "lesson": "Bài 98",
@@ -15080,8 +15484,8 @@
    }
   },
   {
-   "day": 148,
-   "date": "2027-04-15",
+   "day": 168,
+   "date": "2027-05-05",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -15100,8 +15504,8 @@
    ]
   },
   {
-   "day": 149,
-   "date": "2027-04-16",
+   "day": 169,
+   "date": "2027-05-06",
    "type": "learn",
    "id": "bai-99",
    "lesson": "Bài 99",
@@ -15204,8 +15608,8 @@
    }
   },
   {
-   "day": 150,
-   "date": "2027-04-17",
+   "day": 170,
+   "date": "2027-05-07",
    "type": "learn",
    "id": "bai-100",
    "lesson": "Bài 100",
@@ -15303,8 +15707,8 @@
    }
   },
   {
-   "day": 151,
-   "date": "2027-04-18",
+   "day": 171,
+   "date": "2027-05-08",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -15323,8 +15727,8 @@
    ]
   },
   {
-   "day": 152,
-   "date": "2027-04-19",
+   "day": 172,
+   "date": "2027-05-09",
    "type": "learn",
    "id": "bai-101",
    "lesson": "Bài 101",
@@ -15417,8 +15821,8 @@
    }
   },
   {
-   "day": 153,
-   "date": "2027-04-20",
+   "day": 173,
+   "date": "2027-05-10",
    "type": "learn",
    "id": "bai-102",
    "lesson": "Bài 102",
@@ -15514,8 +15918,8 @@
    }
   },
   {
-   "day": 154,
-   "date": "2027-04-21",
+   "day": 174,
+   "date": "2027-05-11",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -15534,8 +15938,8 @@
    ]
   },
   {
-   "day": 155,
-   "date": "2027-04-22",
+   "day": 175,
+   "date": "2027-05-12",
    "type": "learn",
    "id": "bai-103",
    "lesson": "Bài 103",
@@ -15638,8 +16042,8 @@
    }
   },
   {
-   "day": 156,
-   "date": "2027-04-23",
+   "day": 176,
+   "date": "2027-05-13",
    "type": "learn",
    "id": "bai-104",
    "lesson": "Bài 104",
@@ -15742,8 +16146,8 @@
    }
   },
   {
-   "day": 157,
-   "date": "2027-04-24",
+   "day": 177,
+   "date": "2027-05-14",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -15762,8 +16166,8 @@
    ]
   },
   {
-   "day": 158,
-   "date": "2027-04-25",
+   "day": 178,
+   "date": "2027-05-15",
    "type": "learn",
    "id": "bai-105",
    "lesson": "Bài 105",
@@ -15861,8 +16265,8 @@
    }
   },
   {
-   "day": 159,
-   "date": "2027-04-26",
+   "day": 179,
+   "date": "2027-05-16",
    "type": "learn",
    "id": "bai-106",
    "lesson": "Bài 106",
@@ -15963,8 +16367,8 @@
    }
   },
   {
-   "day": 160,
-   "date": "2027-04-27",
+   "day": 180,
+   "date": "2027-05-17",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -15983,8 +16387,8 @@
    ]
   },
   {
-   "day": 161,
-   "date": "2027-04-28",
+   "day": 181,
+   "date": "2027-05-18",
    "type": "learn",
    "id": "bai-107",
    "lesson": "Bài 107",
@@ -16087,8 +16491,8 @@
    }
   },
   {
-   "day": 162,
-   "date": "2027-04-29",
+   "day": 182,
+   "date": "2027-05-19",
    "type": "learn",
    "id": "bai-108",
    "lesson": "Bài 108",
@@ -16191,8 +16595,8 @@
    }
   },
   {
-   "day": 163,
-   "date": "2027-04-30",
+   "day": 183,
+   "date": "2027-05-20",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -16211,8 +16615,8 @@
    ]
   },
   {
-   "day": 164,
-   "date": "2027-05-01",
+   "day": 184,
+   "date": "2027-05-21",
    "type": "learn",
    "id": "bai-109",
    "lesson": "Bài 109",
@@ -16315,8 +16719,8 @@
    }
   },
   {
-   "day": 165,
-   "date": "2027-05-02",
+   "day": 185,
+   "date": "2027-05-22",
    "type": "learn",
    "id": "bai-110",
    "lesson": "Bài 110",
@@ -16417,8 +16821,8 @@
    }
   },
   {
-   "day": 166,
-   "date": "2027-05-03",
+   "day": 186,
+   "date": "2027-05-23",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -16437,8 +16841,8 @@
    ]
   },
   {
-   "day": 167,
-   "date": "2027-05-04",
+   "day": 187,
+   "date": "2027-05-24",
    "type": "learn",
    "id": "bai-111",
    "lesson": "Bài 111",
@@ -16541,8 +16945,8 @@
    }
   },
   {
-   "day": 168,
-   "date": "2027-05-05",
+   "day": 188,
+   "date": "2027-05-25",
    "type": "learn",
    "id": "bai-112",
    "lesson": "Bài 112",
@@ -16645,8 +17049,8 @@
    }
   },
   {
-   "day": 169,
-   "date": "2027-05-06",
+   "day": 189,
+   "date": "2027-05-26",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -16665,8 +17069,8 @@
    ]
   },
   {
-   "day": 170,
-   "date": "2027-05-07",
+   "day": 190,
+   "date": "2027-05-27",
    "type": "learn",
    "id": "bai-113",
    "lesson": "Bài 113",
@@ -16772,8 +17176,8 @@
    }
   },
   {
-   "day": 171,
-   "date": "2027-05-08",
+   "day": 191,
+   "date": "2027-05-28",
    "type": "learn",
    "id": "bai-114",
    "lesson": "Bài 114",
@@ -16876,8 +17280,8 @@
    }
   },
   {
-   "day": 172,
-   "date": "2027-05-09",
+   "day": 192,
+   "date": "2027-05-29",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -16896,8 +17300,8 @@
    ]
   },
   {
-   "day": 173,
-   "date": "2027-05-10",
+   "day": 193,
+   "date": "2027-05-30",
    "type": "learn",
    "id": "bai-115",
    "lesson": "Bài 115",
@@ -16995,8 +17399,8 @@
    }
   },
   {
-   "day": 174,
-   "date": "2027-05-11",
+   "day": 194,
+   "date": "2027-05-31",
    "type": "learn",
    "id": "bai-116",
    "lesson": "Bài 116",
@@ -17094,8 +17498,8 @@
    }
   },
   {
-   "day": 175,
-   "date": "2027-05-12",
+   "day": 195,
+   "date": "2027-06-01",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -17114,8 +17518,8 @@
    ]
   },
   {
-   "day": 176,
-   "date": "2027-05-13",
+   "day": 196,
+   "date": "2027-06-02",
    "type": "learn",
    "id": "bai-117",
    "lesson": "Bài 117",
@@ -17206,8 +17610,8 @@
    }
   },
   {
-   "day": 177,
-   "date": "2027-05-14",
+   "day": 197,
+   "date": "2027-06-03",
    "type": "learn",
    "id": "bai-118",
    "lesson": "Bài 118",
@@ -17305,8 +17709,8 @@
    }
   },
   {
-   "day": 178,
-   "date": "2027-05-15",
+   "day": 198,
+   "date": "2027-06-04",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -17325,8 +17729,8 @@
    ]
   },
   {
-   "day": 179,
-   "date": "2027-05-16",
+   "day": 199,
+   "date": "2027-06-05",
    "type": "learn",
    "id": "bai-119",
    "lesson": "Bài 119",
@@ -17434,8 +17838,8 @@
    }
   },
   {
-   "day": 180,
-   "date": "2027-05-17",
+   "day": 200,
+   "date": "2027-06-06",
    "type": "learn",
    "id": "bai-120",
    "lesson": "Bài 120",
@@ -17538,8 +17942,8 @@
    }
   },
   {
-   "day": 181,
-   "date": "2027-05-18",
+   "day": 201,
+   "date": "2027-06-07",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -17558,8 +17962,8 @@
    ]
   },
   {
-   "day": 182,
-   "date": "2027-05-19",
+   "day": 202,
+   "date": "2027-06-08",
    "type": "learn",
    "id": "bai-121",
    "lesson": "Bài 121",
@@ -17660,8 +18064,8 @@
    }
   },
   {
-   "day": 183,
-   "date": "2027-05-20",
+   "day": 203,
+   "date": "2027-06-09",
    "type": "learn",
    "id": "bai-122",
    "lesson": "Bài 122",
@@ -17769,8 +18173,8 @@
    }
   },
   {
-   "day": 184,
-   "date": "2027-05-21",
+   "day": 204,
+   "date": "2027-06-10",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -17789,8 +18193,8 @@
    ]
   },
   {
-   "day": 185,
-   "date": "2027-05-22",
+   "day": 205,
+   "date": "2027-06-11",
    "type": "learn",
    "id": "bai-123",
    "lesson": "Bài 123",
@@ -17893,8 +18297,8 @@
    }
   },
   {
-   "day": 186,
-   "date": "2027-05-23",
+   "day": 206,
+   "date": "2027-06-12",
    "type": "learn",
    "id": "bai-124",
    "lesson": "Bài 124",
@@ -17997,8 +18401,8 @@
    }
   },
   {
-   "day": 187,
-   "date": "2027-05-24",
+   "day": 207,
+   "date": "2027-06-13",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -18017,8 +18421,8 @@
    ]
   },
   {
-   "day": 188,
-   "date": "2027-05-25",
+   "day": 208,
+   "date": "2027-06-14",
    "type": "learn",
    "id": "bai-125",
    "lesson": "Bài 125",
@@ -18114,8 +18518,8 @@
    }
   },
   {
-   "day": 189,
-   "date": "2027-05-26",
+   "day": 209,
+   "date": "2027-06-15",
    "type": "learn",
    "id": "bai-126",
    "lesson": "Bài 126",
@@ -18218,8 +18622,8 @@
    }
   },
   {
-   "day": 190,
-   "date": "2027-05-27",
+   "day": 210,
+   "date": "2027-06-16",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -18238,8 +18642,8 @@
    ]
   },
   {
-   "day": 191,
-   "date": "2027-05-28",
+   "day": 211,
+   "date": "2027-06-17",
    "type": "learn",
    "id": "bai-127",
    "lesson": "Bài 127",
@@ -18342,8 +18746,8 @@
    }
   },
   {
-   "day": 192,
-   "date": "2027-05-29",
+   "day": 212,
+   "date": "2027-06-18",
    "type": "learn",
    "id": "bai-128",
    "lesson": "Bài 128",
@@ -18446,8 +18850,8 @@
    }
   },
   {
-   "day": 193,
-   "date": "2027-05-30",
+   "day": 213,
+   "date": "2027-06-19",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -18466,8 +18870,8 @@
    ]
   },
   {
-   "day": 194,
-   "date": "2027-05-31",
+   "day": 214,
+   "date": "2027-06-20",
    "type": "learn",
    "id": "bai-129",
    "lesson": "Bài 129",
@@ -18568,8 +18972,8 @@
    }
   },
   {
-   "day": 195,
-   "date": "2027-06-01",
+   "day": 215,
+   "date": "2027-06-21",
    "type": "learn",
    "id": "bai-130",
    "lesson": "Bài 130",
@@ -18672,8 +19076,8 @@
    }
   },
   {
-   "day": 196,
-   "date": "2027-06-02",
+   "day": 216,
+   "date": "2027-06-22",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -18692,8 +19096,8 @@
    ]
   },
   {
-   "day": 197,
-   "date": "2027-06-03",
+   "day": 217,
+   "date": "2027-06-23",
    "type": "learn",
    "id": "bai-131",
    "lesson": "Bài 131",
@@ -18796,8 +19200,8 @@
    }
   },
   {
-   "day": 198,
-   "date": "2027-06-04",
+   "day": 218,
+   "date": "2027-06-24",
    "type": "learn",
    "id": "bai-132",
    "lesson": "Bài 132",
@@ -18900,8 +19304,8 @@
    }
   },
   {
-   "day": 199,
-   "date": "2027-06-05",
+   "day": 219,
+   "date": "2027-06-25",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -18920,8 +19324,8 @@
    ]
   },
   {
-   "day": 200,
-   "date": "2027-06-06",
+   "day": 220,
+   "date": "2027-06-26",
    "type": "learn",
    "id": "bai-133",
    "lesson": "Bài 133",
@@ -19022,8 +19426,8 @@
    }
   },
   {
-   "day": 201,
-   "date": "2027-06-07",
+   "day": 221,
+   "date": "2027-06-27",
    "type": "learn",
    "id": "bai-134",
    "lesson": "Bài 134",
@@ -19131,8 +19535,8 @@
    }
   },
   {
-   "day": 202,
-   "date": "2027-06-08",
+   "day": 222,
+   "date": "2027-06-28",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -19151,8 +19555,8 @@
    ]
   },
   {
-   "day": 203,
-   "date": "2027-06-09",
+   "day": 223,
+   "date": "2027-06-29",
    "type": "learn",
    "id": "bai-135",
    "lesson": "Bài 135",
@@ -19260,8 +19664,8 @@
    }
   },
   {
-   "day": 204,
-   "date": "2027-06-10",
+   "day": 224,
+   "date": "2027-06-30",
    "type": "learn",
    "id": "bai-136",
    "lesson": "Bài 136",
@@ -19367,8 +19771,8 @@
    }
   },
   {
-   "day": 205,
-   "date": "2027-06-11",
+   "day": 225,
+   "date": "2027-07-01",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -19387,8 +19791,8 @@
    ]
   },
   {
-   "day": 206,
-   "date": "2027-06-12",
+   "day": 226,
+   "date": "2027-07-02",
    "type": "learn",
    "id": "bai-137",
    "lesson": "Bài 137",
@@ -19496,8 +19900,8 @@
    }
   },
   {
-   "day": 207,
-   "date": "2027-06-13",
+   "day": 227,
+   "date": "2027-07-03",
    "type": "learn",
    "id": "bai-138",
    "lesson": "Bài 138",
@@ -19605,8 +20009,8 @@
    }
   },
   {
-   "day": 208,
-   "date": "2027-06-14",
+   "day": 228,
+   "date": "2027-07-04",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -19625,8 +20029,8 @@
    ]
   },
   {
-   "day": 209,
-   "date": "2027-06-15",
+   "day": 229,
+   "date": "2027-07-05",
    "type": "learn",
    "id": "bai-139",
    "lesson": "Bài 139",
@@ -19724,8 +20128,8 @@
    }
   },
   {
-   "day": 210,
-   "date": "2027-06-16",
+   "day": 230,
+   "date": "2027-07-06",
    "type": "learn",
    "id": "bai-140",
    "lesson": "Bài 140",
@@ -19826,8 +20230,8 @@
    }
   },
   {
-   "day": 211,
-   "date": "2027-06-17",
+   "day": 231,
+   "date": "2027-07-07",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -19846,8 +20250,8 @@
    ]
   },
   {
-   "day": 212,
-   "date": "2027-06-18",
+   "day": 232,
+   "date": "2027-07-08",
    "type": "learn",
    "id": "bai-141",
    "lesson": "Bài 141",
@@ -19950,8 +20354,8 @@
    }
   },
   {
-   "day": 213,
-   "date": "2027-06-19",
+   "day": 233,
+   "date": "2027-07-09",
    "type": "learn",
    "id": "bai-142",
    "lesson": "Bài 142",
@@ -20049,8 +20453,8 @@
    }
   },
   {
-   "day": 214,
-   "date": "2027-06-20",
+   "day": 234,
+   "date": "2027-07-10",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -20069,8 +20473,8 @@
    ]
   },
   {
-   "day": 215,
-   "date": "2027-06-21",
+   "day": 235,
+   "date": "2027-07-11",
    "type": "learn",
    "id": "bai-143",
    "lesson": "Bài 143",
@@ -20183,8 +20587,8 @@
    }
   },
   {
-   "day": 216,
-   "date": "2027-06-22",
+   "day": 236,
+   "date": "2027-07-12",
    "type": "learn",
    "id": "bai-144",
    "lesson": "Bài 144",
@@ -20295,8 +20699,8 @@
    }
   },
   {
-   "day": 217,
-   "date": "2027-06-23",
+   "day": 237,
+   "date": "2027-07-13",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -20315,8 +20719,8 @@
    ]
   },
   {
-   "day": 218,
-   "date": "2027-06-24",
+   "day": 238,
+   "date": "2027-07-14",
    "type": "learn",
    "id": "bai-145",
    "lesson": "Bài 145",
@@ -20434,8 +20838,8 @@
    }
   },
   {
-   "day": 219,
-   "date": "2027-06-25",
+   "day": 239,
+   "date": "2027-07-15",
    "type": "learn",
    "id": "bai-146",
    "lesson": "Bài 146",
@@ -20548,8 +20952,8 @@
    }
   },
   {
-   "day": 220,
-   "date": "2027-06-26",
+   "day": 240,
+   "date": "2027-07-16",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -20568,8 +20972,8 @@
    ]
   },
   {
-   "day": 221,
-   "date": "2027-06-27",
+   "day": 241,
+   "date": "2027-07-17",
    "type": "learn",
    "id": "bai-147",
    "lesson": "Bài 147",
@@ -20682,8 +21086,8 @@
    }
   },
   {
-   "day": 222,
-   "date": "2027-06-28",
+   "day": 242,
+   "date": "2027-07-18",
    "type": "learn",
    "id": "bai-148",
    "lesson": "Bài 148",
@@ -20779,8 +21183,8 @@
    }
   },
   {
-   "day": 223,
-   "date": "2027-06-29",
+   "day": 243,
+   "date": "2027-07-19",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -20799,8 +21203,8 @@
    ]
   },
   {
-   "day": 224,
-   "date": "2027-06-30",
+   "day": 244,
+   "date": "2027-07-20",
    "type": "learn",
    "id": "bai-149",
    "lesson": "Bài 149",
@@ -20893,8 +21297,8 @@
    }
   },
   {
-   "day": 225,
-   "date": "2027-07-01",
+   "day": 245,
+   "date": "2027-07-21",
    "type": "learn",
    "id": "bai-150",
    "lesson": "Bài 150",
@@ -20987,8 +21391,8 @@
    }
   },
   {
-   "day": 226,
-   "date": "2027-07-02",
+   "day": 246,
+   "date": "2027-07-22",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -21007,8 +21411,8 @@
    ]
   },
   {
-   "day": 227,
-   "date": "2027-07-03",
+   "day": 247,
+   "date": "2027-07-23",
    "type": "learn",
    "id": "bai-151",
    "lesson": "Bài 151",
@@ -21106,8 +21510,8 @@
    }
   },
   {
-   "day": 228,
-   "date": "2027-07-04",
+   "day": 248,
+   "date": "2027-07-24",
    "type": "learn",
    "id": "bai-152",
    "lesson": "Bài 152",
@@ -21208,8 +21612,8 @@
    }
   },
   {
-   "day": 229,
-   "date": "2027-07-05",
+   "day": 249,
+   "date": "2027-07-25",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -21228,8 +21632,8 @@
    ]
   },
   {
-   "day": 230,
-   "date": "2027-07-06",
+   "day": 250,
+   "date": "2027-07-26",
    "type": "learn",
    "id": "bai-153",
    "lesson": "Bài 153",
@@ -21332,8 +21736,8 @@
    }
   },
   {
-   "day": 231,
-   "date": "2027-07-07",
+   "day": 251,
+   "date": "2027-07-27",
    "type": "learn",
    "id": "bai-154",
    "lesson": "Bài 154",
@@ -21441,8 +21845,8 @@
    }
   },
   {
-   "day": 232,
-   "date": "2027-07-08",
+   "day": 252,
+   "date": "2027-07-28",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -21461,8 +21865,8 @@
    ]
   },
   {
-   "day": 233,
-   "date": "2027-07-09",
+   "day": 253,
+   "date": "2027-07-29",
    "type": "learn",
    "id": "bai-155",
    "lesson": "Bài 155",
@@ -21563,8 +21967,8 @@
    }
   },
   {
-   "day": 234,
-   "date": "2027-07-10",
+   "day": 254,
+   "date": "2027-07-30",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -21581,8 +21985,8 @@
    ]
   },
   {
-   "day": 235,
-   "date": "2027-07-11",
+   "day": 255,
+   "date": "2027-07-31",
    "type": "review",
    "mock": false,
    "level": 4,
@@ -21598,8 +22002,8 @@
    ]
   },
   {
-   "day": 236,
-   "date": "2027-07-12",
+   "day": 256,
+   "date": "2027-08-01",
    "type": "review",
    "mock": true,
    "level": 4,
@@ -21615,8 +22019,8 @@
    ]
   },
   {
-   "day": 237,
-   "date": "2027-07-13",
+   "day": 257,
+   "date": "2027-08-02",
    "type": "learn",
    "id": "bai-156",
    "lesson": "Bài 156",
@@ -21729,8 +22133,8 @@
    }
   },
   {
-   "day": 238,
-   "date": "2027-07-14",
+   "day": 258,
+   "date": "2027-08-03",
    "type": "learn",
    "id": "bai-157",
    "lesson": "Bài 157",
@@ -21848,8 +22252,8 @@
    }
   },
   {
-   "day": 239,
-   "date": "2027-07-15",
+   "day": 259,
+   "date": "2027-08-04",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -21868,8 +22272,8 @@
    ]
   },
   {
-   "day": 240,
-   "date": "2027-07-16",
+   "day": 260,
+   "date": "2027-08-05",
    "type": "learn",
    "id": "bai-158",
    "lesson": "Bài 158",
@@ -21982,8 +22386,8 @@
    }
   },
   {
-   "day": 241,
-   "date": "2027-07-17",
+   "day": 261,
+   "date": "2027-08-06",
    "type": "learn",
    "id": "bai-159",
    "lesson": "Bài 159",
@@ -22106,8 +22510,8 @@
    }
   },
   {
-   "day": 242,
-   "date": "2027-07-18",
+   "day": 262,
+   "date": "2027-08-07",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -22126,8 +22530,8 @@
    ]
   },
   {
-   "day": 243,
-   "date": "2027-07-19",
+   "day": 263,
+   "date": "2027-08-08",
    "type": "learn",
    "id": "bai-160",
    "lesson": "Bài 160",
@@ -22245,8 +22649,8 @@
    }
   },
   {
-   "day": 244,
-   "date": "2027-07-20",
+   "day": 264,
+   "date": "2027-08-09",
    "type": "learn",
    "id": "bai-161",
    "lesson": "Bài 161",
@@ -22369,8 +22773,8 @@
    }
   },
   {
-   "day": 245,
-   "date": "2027-07-21",
+   "day": 265,
+   "date": "2027-08-10",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -22389,8 +22793,8 @@
    ]
   },
   {
-   "day": 246,
-   "date": "2027-07-22",
+   "day": 266,
+   "date": "2027-08-11",
    "type": "learn",
    "id": "bai-162",
    "lesson": "Bài 162",
@@ -22501,8 +22905,8 @@
    }
   },
   {
-   "day": 247,
-   "date": "2027-07-23",
+   "day": 267,
+   "date": "2027-08-12",
    "type": "learn",
    "id": "bai-163",
    "lesson": "Bài 163",
@@ -22615,8 +23019,8 @@
    }
   },
   {
-   "day": 248,
-   "date": "2027-07-24",
+   "day": 268,
+   "date": "2027-08-13",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -22635,8 +23039,8 @@
    ]
   },
   {
-   "day": 249,
-   "date": "2027-07-25",
+   "day": 269,
+   "date": "2027-08-14",
    "type": "learn",
    "id": "bai-164",
    "lesson": "Bài 164",
@@ -22749,8 +23153,8 @@
    }
   },
   {
-   "day": 250,
-   "date": "2027-07-26",
+   "day": 270,
+   "date": "2027-08-15",
    "type": "learn",
    "id": "bai-165",
    "lesson": "Bài 165",
@@ -22873,8 +23277,8 @@
    }
   },
   {
-   "day": 251,
-   "date": "2027-07-27",
+   "day": 271,
+   "date": "2027-08-16",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -22893,8 +23297,8 @@
    ]
   },
   {
-   "day": 252,
-   "date": "2027-07-28",
+   "day": 272,
+   "date": "2027-08-17",
    "type": "learn",
    "id": "bai-166",
    "lesson": "Bài 166",
@@ -23012,8 +23416,8 @@
    }
   },
   {
-   "day": 253,
-   "date": "2027-07-29",
+   "day": 273,
+   "date": "2027-08-18",
    "type": "learn",
    "id": "bai-167",
    "lesson": "Bài 167",
@@ -23136,8 +23540,8 @@
    }
   },
   {
-   "day": 254,
-   "date": "2027-07-30",
+   "day": 274,
+   "date": "2027-08-19",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -23156,8 +23560,8 @@
    ]
   },
   {
-   "day": 255,
-   "date": "2027-07-31",
+   "day": 275,
+   "date": "2027-08-20",
    "type": "learn",
    "id": "bai-168",
    "lesson": "Bài 168",
@@ -23275,8 +23679,8 @@
    }
   },
   {
-   "day": 256,
-   "date": "2027-08-01",
+   "day": 276,
+   "date": "2027-08-21",
    "type": "learn",
    "id": "bai-169",
    "lesson": "Bài 169",
@@ -23392,8 +23796,8 @@
    }
   },
   {
-   "day": 257,
-   "date": "2027-08-02",
+   "day": 277,
+   "date": "2027-08-22",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -23412,8 +23816,8 @@
    ]
   },
   {
-   "day": 258,
-   "date": "2027-08-03",
+   "day": 278,
+   "date": "2027-08-23",
    "type": "learn",
    "id": "bai-170",
    "lesson": "Bài 170",
@@ -23526,8 +23930,8 @@
    }
   },
   {
-   "day": 259,
-   "date": "2027-08-04",
+   "day": 279,
+   "date": "2027-08-24",
    "type": "learn",
    "id": "bai-171",
    "lesson": "Bài 171",
@@ -23645,8 +24049,8 @@
    }
   },
   {
-   "day": 260,
-   "date": "2027-08-05",
+   "day": 280,
+   "date": "2027-08-25",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -23665,8 +24069,8 @@
    ]
   },
   {
-   "day": 261,
-   "date": "2027-08-06",
+   "day": 281,
+   "date": "2027-08-26",
    "type": "learn",
    "id": "bai-172",
    "lesson": "Bài 172",
@@ -23774,8 +24178,8 @@
    }
   },
   {
-   "day": 262,
-   "date": "2027-08-07",
+   "day": 282,
+   "date": "2027-08-27",
    "type": "learn",
    "id": "bai-173",
    "lesson": "Bài 173",
@@ -23883,8 +24287,8 @@
    }
   },
   {
-   "day": 263,
-   "date": "2027-08-08",
+   "day": 283,
+   "date": "2027-08-28",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -23903,8 +24307,8 @@
    ]
   },
   {
-   "day": 264,
-   "date": "2027-08-09",
+   "day": 284,
+   "date": "2027-08-29",
    "type": "learn",
    "id": "bai-174",
    "lesson": "Bài 174",
@@ -24017,8 +24421,8 @@
    }
   },
   {
-   "day": 265,
-   "date": "2027-08-10",
+   "day": 285,
+   "date": "2027-08-30",
    "type": "learn",
    "id": "bai-175",
    "lesson": "Bài 175",
@@ -24126,8 +24530,8 @@
    }
   },
   {
-   "day": 266,
-   "date": "2027-08-11",
+   "day": 286,
+   "date": "2027-08-31",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -24146,8 +24550,8 @@
    ]
   },
   {
-   "day": 267,
-   "date": "2027-08-12",
+   "day": 287,
+   "date": "2027-09-01",
    "type": "learn",
    "id": "bai-176",
    "lesson": "Bài 176",
@@ -24278,8 +24682,8 @@
    }
   },
   {
-   "day": 268,
-   "date": "2027-08-13",
+   "day": 288,
+   "date": "2027-09-02",
    "type": "learn",
    "id": "bai-177",
    "lesson": "Bài 177",
@@ -24407,8 +24811,8 @@
    }
   },
   {
-   "day": 269,
-   "date": "2027-08-14",
+   "day": 289,
+   "date": "2027-09-03",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -24427,8 +24831,8 @@
    ]
   },
   {
-   "day": 270,
-   "date": "2027-08-15",
+   "day": 290,
+   "date": "2027-09-04",
    "type": "learn",
    "id": "bai-178",
    "lesson": "Bài 178",
@@ -24561,8 +24965,8 @@
    }
   },
   {
-   "day": 271,
-   "date": "2027-08-16",
+   "day": 291,
+   "date": "2027-09-05",
    "type": "learn",
    "id": "bai-179",
    "lesson": "Bài 179",
@@ -24680,8 +25084,8 @@
    }
   },
   {
-   "day": 272,
-   "date": "2027-08-17",
+   "day": 292,
+   "date": "2027-09-06",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -24700,8 +25104,8 @@
    ]
   },
   {
-   "day": 273,
-   "date": "2027-08-18",
+   "day": 293,
+   "date": "2027-09-07",
    "type": "learn",
    "id": "bai-180",
    "lesson": "Bài 180",
@@ -24819,8 +25223,8 @@
    }
   },
   {
-   "day": 274,
-   "date": "2027-08-19",
+   "day": 294,
+   "date": "2027-09-08",
    "type": "learn",
    "id": "bai-181",
    "lesson": "Bài 181",
@@ -24938,8 +25342,8 @@
    }
   },
   {
-   "day": 275,
-   "date": "2027-08-20",
+   "day": 295,
+   "date": "2027-09-09",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -24958,8 +25362,8 @@
    ]
   },
   {
-   "day": 276,
-   "date": "2027-08-21",
+   "day": 296,
+   "date": "2027-09-10",
    "type": "learn",
    "id": "bai-182",
    "lesson": "Bài 182",
@@ -25085,8 +25489,8 @@
    }
   },
   {
-   "day": 277,
-   "date": "2027-08-22",
+   "day": 297,
+   "date": "2027-09-11",
    "type": "learn",
    "id": "bai-183",
    "lesson": "Bài 183",
@@ -25214,8 +25618,8 @@
    }
   },
   {
-   "day": 278,
-   "date": "2027-08-23",
+   "day": 298,
+   "date": "2027-09-12",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -25234,8 +25638,8 @@
    ]
   },
   {
-   "day": 279,
-   "date": "2027-08-24",
+   "day": 299,
+   "date": "2027-09-13",
    "type": "learn",
    "id": "bai-184",
    "lesson": "Bài 184",
@@ -25358,8 +25762,8 @@
    }
   },
   {
-   "day": 280,
-   "date": "2027-08-25",
+   "day": 300,
+   "date": "2027-09-14",
    "type": "learn",
    "id": "bai-185",
    "lesson": "Bài 185",
@@ -25487,8 +25891,8 @@
    }
   },
   {
-   "day": 281,
-   "date": "2027-08-26",
+   "day": 301,
+   "date": "2027-09-15",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -25507,8 +25911,8 @@
    ]
   },
   {
-   "day": 282,
-   "date": "2027-08-27",
+   "day": 302,
+   "date": "2027-09-16",
    "type": "learn",
    "id": "bai-186",
    "lesson": "Bài 186",
@@ -25626,8 +26030,8 @@
    }
   },
   {
-   "day": 283,
-   "date": "2027-08-28",
+   "day": 303,
+   "date": "2027-09-17",
    "type": "learn",
    "id": "bai-187",
    "lesson": "Bài 187",
@@ -25745,8 +26149,8 @@
    }
   },
   {
-   "day": 284,
-   "date": "2027-08-29",
+   "day": 304,
+   "date": "2027-09-18",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -25765,8 +26169,8 @@
    ]
   },
   {
-   "day": 285,
-   "date": "2027-08-30",
+   "day": 305,
+   "date": "2027-09-19",
    "type": "learn",
    "id": "bai-188",
    "lesson": "Bài 188",
@@ -25879,8 +26283,8 @@
    }
   },
   {
-   "day": 286,
-   "date": "2027-08-31",
+   "day": 306,
+   "date": "2027-09-20",
    "type": "learn",
    "id": "bai-189",
    "lesson": "Bài 189",
@@ -25996,8 +26400,8 @@
    }
   },
   {
-   "day": 287,
-   "date": "2027-09-01",
+   "day": 307,
+   "date": "2027-09-21",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -26016,8 +26420,8 @@
    ]
   },
   {
-   "day": 288,
-   "date": "2027-09-02",
+   "day": 308,
+   "date": "2027-09-22",
    "type": "learn",
    "id": "bai-190",
    "lesson": "Bài 190",
@@ -26155,8 +26559,8 @@
    }
   },
   {
-   "day": 289,
-   "date": "2027-09-03",
+   "day": 309,
+   "date": "2027-09-23",
    "type": "learn",
    "id": "bai-191",
    "lesson": "Bài 191",
@@ -26289,8 +26693,8 @@
    }
   },
   {
-   "day": 290,
-   "date": "2027-09-04",
+   "day": 310,
+   "date": "2027-09-24",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -26309,8 +26713,8 @@
    ]
   },
   {
-   "day": 291,
-   "date": "2027-09-05",
+   "day": 311,
+   "date": "2027-09-25",
    "type": "learn",
    "id": "bai-192",
    "lesson": "Bài 192",
@@ -26443,8 +26847,8 @@
    }
   },
   {
-   "day": 292,
-   "date": "2027-09-06",
+   "day": 312,
+   "date": "2027-09-26",
    "type": "learn",
    "id": "bai-193",
    "lesson": "Bài 193",
@@ -26582,8 +26986,8 @@
    }
   },
   {
-   "day": 293,
-   "date": "2027-09-07",
+   "day": 313,
+   "date": "2027-09-27",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -26602,8 +27006,8 @@
    ]
   },
   {
-   "day": 294,
-   "date": "2027-09-08",
+   "day": 314,
+   "date": "2027-09-28",
    "type": "learn",
    "id": "bai-194",
    "lesson": "Bài 194",
@@ -26726,8 +27130,8 @@
    }
   },
   {
-   "day": 295,
-   "date": "2027-09-09",
+   "day": 315,
+   "date": "2027-09-29",
    "type": "learn",
    "id": "bai-195",
    "lesson": "Bài 195",
@@ -26850,8 +27254,8 @@
    }
   },
   {
-   "day": 296,
-   "date": "2027-09-10",
+   "day": 316,
+   "date": "2027-09-30",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -26870,8 +27274,8 @@
    ]
   },
   {
-   "day": 297,
-   "date": "2027-09-11",
+   "day": 317,
+   "date": "2027-10-01",
    "type": "learn",
    "id": "bai-196",
    "lesson": "Bài 196",
@@ -26987,8 +27391,8 @@
    }
   },
   {
-   "day": 298,
-   "date": "2027-09-12",
+   "day": 318,
+   "date": "2027-10-02",
    "type": "learn",
    "id": "bai-197",
    "lesson": "Bài 197",
@@ -27111,8 +27515,8 @@
    }
   },
   {
-   "day": 299,
-   "date": "2027-09-13",
+   "day": 319,
+   "date": "2027-10-03",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -27131,8 +27535,8 @@
    ]
   },
   {
-   "day": 300,
-   "date": "2027-09-14",
+   "day": 320,
+   "date": "2027-10-04",
    "type": "learn",
    "id": "bai-198",
    "lesson": "Bài 198",
@@ -27245,8 +27649,8 @@
    }
   },
   {
-   "day": 301,
-   "date": "2027-09-15",
+   "day": 321,
+   "date": "2027-10-05",
    "type": "learn",
    "id": "bai-199",
    "lesson": "Bài 199",
@@ -27359,8 +27763,8 @@
    }
   },
   {
-   "day": 302,
-   "date": "2027-09-16",
+   "day": 322,
+   "date": "2027-10-06",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -27379,8 +27783,8 @@
    ]
   },
   {
-   "day": 303,
-   "date": "2027-09-17",
+   "day": 323,
+   "date": "2027-10-07",
    "type": "learn",
    "id": "bai-200",
    "lesson": "Bài 200",
@@ -27493,8 +27897,8 @@
    }
   },
   {
-   "day": 304,
-   "date": "2027-09-18",
+   "day": 324,
+   "date": "2027-10-08",
    "type": "learn",
    "id": "bai-201",
    "lesson": "Bài 201",
@@ -27612,8 +28016,8 @@
    }
   },
   {
-   "day": 305,
-   "date": "2027-09-19",
+   "day": 325,
+   "date": "2027-10-09",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -27632,8 +28036,8 @@
    ]
   },
   {
-   "day": 306,
-   "date": "2027-09-20",
+   "day": 326,
+   "date": "2027-10-10",
    "type": "learn",
    "id": "bai-202",
    "lesson": "Bài 202",
@@ -27756,8 +28160,8 @@
    }
   },
   {
-   "day": 307,
-   "date": "2027-09-21",
+   "day": 327,
+   "date": "2027-10-11",
    "type": "learn",
    "id": "bai-203",
    "lesson": "Bài 203",
@@ -27878,8 +28282,8 @@
    }
   },
   {
-   "day": 308,
-   "date": "2027-09-22",
+   "day": 328,
+   "date": "2027-10-12",
    "type": "review",
    "mock": true,
    "level": 5,
@@ -27898,8 +28302,8 @@
    ]
   },
   {
-   "day": 309,
-   "date": "2027-09-23",
+   "day": 329,
+   "date": "2027-10-13",
    "type": "learn",
    "id": "bai-204",
    "lesson": "Bài 204",
@@ -28017,8 +28421,8 @@
    }
   },
   {
-   "day": 310,
-   "date": "2027-09-24",
+   "day": 330,
+   "date": "2027-10-14",
    "type": "learn",
    "id": "bai-205",
    "lesson": "Bài 205",
@@ -28146,8 +28550,8 @@
    }
   },
   {
-   "day": 311,
-   "date": "2027-09-25",
+   "day": 331,
+   "date": "2027-10-15",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -28166,8 +28570,8 @@
    ]
   },
   {
-   "day": 312,
-   "date": "2027-09-26",
+   "day": 332,
+   "date": "2027-10-16",
    "type": "learn",
    "id": "bai-206",
    "lesson": "Bài 206",
@@ -28300,8 +28704,8 @@
    }
   },
   {
-   "day": 313,
-   "date": "2027-09-27",
+   "day": 333,
+   "date": "2027-10-17",
    "type": "learn",
    "id": "bai-207",
    "lesson": "Bài 207",
@@ -28429,8 +28833,8 @@
    }
   },
   {
-   "day": 314,
-   "date": "2027-09-28",
+   "day": 334,
+   "date": "2027-10-18",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -28449,8 +28853,8 @@
    ]
   },
   {
-   "day": 315,
-   "date": "2027-09-29",
+   "day": 335,
+   "date": "2027-10-19",
    "type": "learn",
    "id": "bai-208",
    "lesson": "Bài 208",
@@ -28583,8 +28987,8 @@
    }
   },
   {
-   "day": 316,
-   "date": "2027-09-30",
+   "day": 336,
+   "date": "2027-10-20",
    "type": "learn",
    "id": "bai-209",
    "lesson": "Bài 209",
@@ -28710,8 +29114,8 @@
    }
   },
   {
-   "day": 317,
-   "date": "2027-10-01",
+   "day": 337,
+   "date": "2027-10-21",
    "type": "review",
    "mock": false,
    "level": 5,
@@ -28730,8 +29134,8 @@
    ]
   },
   {
-   "day": 318,
-   "date": "2027-10-02",
+   "day": 338,
+   "date": "2027-10-22",
    "type": "learn",
    "id": "bai-210",
    "lesson": "Bài 210",
@@ -28864,8 +29268,8 @@
    }
   },
   {
-   "day": 319,
-   "date": "2027-10-03",
+   "day": 339,
+   "date": "2027-10-23",
    "type": "learn",
    "id": "bai-211",
    "lesson": "Bài 211",
@@ -28998,8 +29402,8 @@
    }
   },
   {
-   "day": 320,
-   "date": "2027-10-04",
+   "day": 340,
+   "date": "2027-10-24",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -29018,8 +29422,8 @@
    ]
   },
   {
-   "day": 321,
-   "date": "2027-10-05",
+   "day": 341,
+   "date": "2027-10-25",
    "type": "learn",
    "id": "bai-212",
    "lesson": "Bài 212",
@@ -29152,8 +29556,8 @@
    }
   },
   {
-   "day": 322,
-   "date": "2027-10-06",
+   "day": 342,
+   "date": "2027-10-26",
    "type": "learn",
    "id": "bai-213",
    "lesson": "Bài 213",
@@ -29286,8 +29690,8 @@
    }
   },
   {
-   "day": 323,
-   "date": "2027-10-07",
+   "day": 343,
+   "date": "2027-10-27",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -29306,8 +29710,8 @@
    ]
   },
   {
-   "day": 324,
-   "date": "2027-10-08",
+   "day": 344,
+   "date": "2027-10-28",
    "type": "learn",
    "id": "bai-214",
    "lesson": "Bài 214",
@@ -29440,8 +29844,8 @@
    }
   },
   {
-   "day": 325,
-   "date": "2027-10-09",
+   "day": 345,
+   "date": "2027-10-29",
    "type": "learn",
    "id": "bai-215",
    "lesson": "Bài 215",
@@ -29569,8 +29973,8 @@
    }
   },
   {
-   "day": 326,
-   "date": "2027-10-10",
+   "day": 346,
+   "date": "2027-10-30",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -29589,8 +29993,8 @@
    ]
   },
   {
-   "day": 327,
-   "date": "2027-10-11",
+   "day": 347,
+   "date": "2027-10-31",
    "type": "learn",
    "id": "bai-216",
    "lesson": "Bài 216",
@@ -29723,8 +30127,8 @@
    }
   },
   {
-   "day": 328,
-   "date": "2027-10-12",
+   "day": 348,
+   "date": "2027-11-01",
    "type": "learn",
    "id": "bai-217",
    "lesson": "Bài 217",
@@ -29857,8 +30261,8 @@
    }
   },
   {
-   "day": 329,
-   "date": "2027-10-13",
+   "day": 349,
+   "date": "2027-11-02",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -29877,8 +30281,8 @@
    ]
   },
   {
-   "day": 330,
-   "date": "2027-10-14",
+   "day": 350,
+   "date": "2027-11-03",
    "type": "learn",
    "id": "bai-218",
    "lesson": "Bài 218",
@@ -30006,8 +30410,8 @@
    }
   },
   {
-   "day": 331,
-   "date": "2027-10-15",
+   "day": 351,
+   "date": "2027-11-04",
    "type": "learn",
    "id": "bai-219",
    "lesson": "Bài 219",
@@ -30130,8 +30534,8 @@
    }
   },
   {
-   "day": 332,
-   "date": "2027-10-16",
+   "day": 352,
+   "date": "2027-11-05",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -30150,8 +30554,8 @@
    ]
   },
   {
-   "day": 333,
-   "date": "2027-10-17",
+   "day": 353,
+   "date": "2027-11-06",
    "type": "learn",
    "id": "bai-220",
    "lesson": "Bài 220",
@@ -30272,8 +30676,8 @@
    }
   },
   {
-   "day": 334,
-   "date": "2027-10-18",
+   "day": 354,
+   "date": "2027-11-07",
    "type": "learn",
    "id": "bai-221",
    "lesson": "Bài 221",
@@ -30401,8 +30805,8 @@
    }
   },
   {
-   "day": 335,
-   "date": "2027-10-19",
+   "day": 355,
+   "date": "2027-11-08",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -30421,8 +30825,8 @@
    ]
   },
   {
-   "day": 336,
-   "date": "2027-10-20",
+   "day": 356,
+   "date": "2027-11-09",
    "type": "learn",
    "id": "bai-222",
    "lesson": "Bài 222",
@@ -30545,8 +30949,8 @@
    }
   },
   {
-   "day": 337,
-   "date": "2027-10-21",
+   "day": 357,
+   "date": "2027-11-10",
    "type": "learn",
    "id": "bai-223",
    "lesson": "Bài 223",
@@ -30669,8 +31073,8 @@
    }
   },
   {
-   "day": 338,
-   "date": "2027-10-22",
+   "day": 358,
+   "date": "2027-11-11",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -30689,8 +31093,8 @@
    ]
   },
   {
-   "day": 339,
-   "date": "2027-10-23",
+   "day": 359,
+   "date": "2027-11-12",
    "type": "learn",
    "id": "bai-224",
    "lesson": "Bài 224",
@@ -30823,8 +31227,8 @@
    }
   },
   {
-   "day": 340,
-   "date": "2027-10-24",
+   "day": 360,
+   "date": "2027-11-13",
    "type": "learn",
    "id": "bai-225",
    "lesson": "Bài 225",
@@ -30957,8 +31361,8 @@
    }
   },
   {
-   "day": 341,
-   "date": "2027-10-25",
+   "day": 361,
+   "date": "2027-11-14",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -30977,8 +31381,8 @@
    ]
   },
   {
-   "day": 342,
-   "date": "2027-10-26",
+   "day": 362,
+   "date": "2027-11-15",
    "type": "learn",
    "id": "bai-226",
    "lesson": "Bài 226",
@@ -31106,8 +31510,8 @@
    }
   },
   {
-   "day": 343,
-   "date": "2027-10-27",
+   "day": 363,
+   "date": "2027-11-16",
    "type": "learn",
    "id": "bai-227",
    "lesson": "Bài 227",
@@ -31240,8 +31644,8 @@
    }
   },
   {
-   "day": 344,
-   "date": "2027-10-28",
+   "day": 364,
+   "date": "2027-11-17",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -31260,8 +31664,8 @@
    ]
   },
   {
-   "day": 345,
-   "date": "2027-10-29",
+   "day": 365,
+   "date": "2027-11-18",
    "type": "learn",
    "id": "bai-228",
    "lesson": "Bài 228",
@@ -31394,8 +31798,8 @@
    }
   },
   {
-   "day": 346,
-   "date": "2027-10-30",
+   "day": 366,
+   "date": "2027-11-19",
    "type": "learn",
    "id": "bai-229",
    "lesson": "Bài 229",
@@ -31523,8 +31927,8 @@
    }
   },
   {
-   "day": 347,
-   "date": "2027-10-31",
+   "day": 367,
+   "date": "2027-11-20",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -31543,8 +31947,8 @@
    ]
   },
   {
-   "day": 348,
-   "date": "2027-11-01",
+   "day": 368,
+   "date": "2027-11-21",
    "type": "learn",
    "id": "bai-230",
    "lesson": "Bài 230",
@@ -31672,8 +32076,8 @@
    }
   },
   {
-   "day": 349,
-   "date": "2027-11-02",
+   "day": 369,
+   "date": "2027-11-22",
    "type": "learn",
    "id": "bai-231",
    "lesson": "Bài 231",
@@ -31804,8 +32208,8 @@
    }
   },
   {
-   "day": 350,
-   "date": "2027-11-03",
+   "day": 370,
+   "date": "2027-11-23",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -31824,8 +32228,8 @@
    ]
   },
   {
-   "day": 351,
-   "date": "2027-11-04",
+   "day": 371,
+   "date": "2027-11-24",
    "type": "learn",
    "id": "bai-232",
    "lesson": "Bài 232",
@@ -31953,8 +32357,8 @@
    }
   },
   {
-   "day": 352,
-   "date": "2027-11-05",
+   "day": 372,
+   "date": "2027-11-25",
    "type": "learn",
    "id": "bai-233",
    "lesson": "Bài 233",
@@ -32082,8 +32486,8 @@
    }
   },
   {
-   "day": 353,
-   "date": "2027-11-06",
+   "day": 373,
+   "date": "2027-11-26",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -32102,8 +32506,8 @@
    ]
   },
   {
-   "day": 354,
-   "date": "2027-11-07",
+   "day": 374,
+   "date": "2027-11-27",
    "type": "learn",
    "id": "bai-234",
    "lesson": "Bài 234",
@@ -32236,8 +32640,8 @@
    }
   },
   {
-   "day": 355,
-   "date": "2027-11-08",
+   "day": 375,
+   "date": "2027-11-28",
    "type": "learn",
    "id": "bai-235",
    "lesson": "Bài 235",
@@ -32370,8 +32774,8 @@
    }
   },
   {
-   "day": 356,
-   "date": "2027-11-09",
+   "day": 376,
+   "date": "2027-11-29",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -32390,8 +32794,8 @@
    ]
   },
   {
-   "day": 357,
-   "date": "2027-11-10",
+   "day": 377,
+   "date": "2027-11-30",
    "type": "learn",
    "id": "bai-236",
    "lesson": "Bài 236",
@@ -32519,8 +32923,8 @@
    }
   },
   {
-   "day": 358,
-   "date": "2027-11-11",
+   "day": 378,
+   "date": "2027-12-01",
    "type": "learn",
    "id": "bai-237",
    "lesson": "Bài 237",
@@ -32648,8 +33052,8 @@
    }
   },
   {
-   "day": 359,
-   "date": "2027-11-12",
+   "day": 379,
+   "date": "2027-12-02",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -32668,8 +33072,8 @@
    ]
   },
   {
-   "day": 360,
-   "date": "2027-11-13",
+   "day": 380,
+   "date": "2027-12-03",
    "type": "learn",
    "id": "bai-238",
    "lesson": "Bài 238",
@@ -32792,8 +33196,8 @@
    }
   },
   {
-   "day": 361,
-   "date": "2027-11-14",
+   "day": 381,
+   "date": "2027-12-04",
    "type": "learn",
    "id": "bai-239",
    "lesson": "Bài 239",
@@ -32921,8 +33325,8 @@
    }
   },
   {
-   "day": 362,
-   "date": "2027-11-15",
+   "day": 382,
+   "date": "2027-12-05",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -32941,8 +33345,8 @@
    ]
   },
   {
-   "day": 363,
-   "date": "2027-11-16",
+   "day": 383,
+   "date": "2027-12-06",
    "type": "learn",
    "id": "bai-240",
    "lesson": "Bài 240",
@@ -33065,8 +33469,8 @@
    }
   },
   {
-   "day": 364,
-   "date": "2027-11-17",
+   "day": 384,
+   "date": "2027-12-07",
    "type": "learn",
    "id": "bai-241",
    "lesson": "Bài 241",
@@ -33194,8 +33598,8 @@
    }
   },
   {
-   "day": 365,
-   "date": "2027-11-18",
+   "day": 385,
+   "date": "2027-12-08",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -33214,8 +33618,8 @@
    ]
   },
   {
-   "day": 366,
-   "date": "2027-11-19",
+   "day": 386,
+   "date": "2027-12-09",
    "type": "learn",
    "id": "bai-242",
    "lesson": "Bài 242",
@@ -33321,8 +33725,8 @@
    }
   },
   {
-   "day": 367,
-   "date": "2027-11-20",
+   "day": 387,
+   "date": "2027-12-10",
    "type": "learn",
    "id": "bai-243",
    "lesson": "Bài 243",
@@ -33435,8 +33839,8 @@
    }
   },
   {
-   "day": 368,
-   "date": "2027-11-21",
+   "day": 388,
+   "date": "2027-12-11",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -33455,8 +33859,8 @@
    ]
   },
   {
-   "day": 369,
-   "date": "2027-11-22",
+   "day": 389,
+   "date": "2027-12-12",
    "type": "learn",
    "id": "bai-244",
    "lesson": "Bài 244",
@@ -33569,8 +33973,8 @@
    }
   },
   {
-   "day": 370,
-   "date": "2027-11-23",
+   "day": 390,
+   "date": "2027-12-13",
    "type": "learn",
    "id": "bai-245",
    "lesson": "Bài 245",
@@ -33678,8 +34082,8 @@
    }
   },
   {
-   "day": 371,
-   "date": "2027-11-24",
+   "day": 391,
+   "date": "2027-12-14",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -33698,8 +34102,8 @@
    ]
   },
   {
-   "day": 372,
-   "date": "2027-11-25",
+   "day": 392,
+   "date": "2027-12-15",
    "type": "learn",
    "id": "bai-246",
    "lesson": "Bài 246",
@@ -33837,8 +34241,8 @@
    }
   },
   {
-   "day": 373,
-   "date": "2027-11-26",
+   "day": 393,
+   "date": "2027-12-16",
    "type": "learn",
    "id": "bai-247",
    "lesson": "Bài 247",
@@ -33976,8 +34380,8 @@
    }
   },
   {
-   "day": 374,
-   "date": "2027-11-27",
+   "day": 394,
+   "date": "2027-12-17",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -33996,8 +34400,8 @@
    ]
   },
   {
-   "day": 375,
-   "date": "2027-11-28",
+   "day": 395,
+   "date": "2027-12-18",
    "type": "learn",
    "id": "bai-248",
    "lesson": "Bài 248",
@@ -34135,8 +34539,8 @@
    }
   },
   {
-   "day": 376,
-   "date": "2027-11-29",
+   "day": 396,
+   "date": "2027-12-19",
    "type": "learn",
    "id": "bai-249",
    "lesson": "Bài 249",
@@ -34274,8 +34678,8 @@
    }
   },
   {
-   "day": 377,
-   "date": "2027-11-30",
+   "day": 397,
+   "date": "2027-12-20",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -34294,8 +34698,8 @@
    ]
   },
   {
-   "day": 378,
-   "date": "2027-12-01",
+   "day": 398,
+   "date": "2027-12-21",
    "type": "learn",
    "id": "bai-250",
    "lesson": "Bài 250",
@@ -34413,8 +34817,8 @@
    }
   },
   {
-   "day": 379,
-   "date": "2027-12-02",
+   "day": 399,
+   "date": "2027-12-22",
    "type": "learn",
    "id": "bai-251",
    "lesson": "Bài 251",
@@ -34532,8 +34936,8 @@
    }
   },
   {
-   "day": 380,
-   "date": "2027-12-03",
+   "day": 400,
+   "date": "2027-12-23",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -34552,8 +34956,8 @@
    ]
   },
   {
-   "day": 381,
-   "date": "2027-12-04",
+   "day": 401,
+   "date": "2027-12-24",
    "type": "learn",
    "id": "bai-252",
    "lesson": "Bài 252",
@@ -34671,8 +35075,8 @@
    }
   },
   {
-   "day": 382,
-   "date": "2027-12-05",
+   "day": 402,
+   "date": "2027-12-25",
    "type": "learn",
    "id": "bai-253",
    "lesson": "Bài 253",
@@ -34788,8 +35192,8 @@
    }
   },
   {
-   "day": 383,
-   "date": "2027-12-06",
+   "day": 403,
+   "date": "2027-12-26",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -34808,8 +35212,8 @@
    ]
   },
   {
-   "day": 384,
-   "date": "2027-12-07",
+   "day": 404,
+   "date": "2027-12-27",
    "type": "learn",
    "id": "bai-254",
    "lesson": "Bài 254",
@@ -34927,8 +35331,8 @@
    }
   },
   {
-   "day": 385,
-   "date": "2027-12-08",
+   "day": 405,
+   "date": "2027-12-28",
    "type": "learn",
    "id": "bai-255",
    "lesson": "Bài 255",
@@ -35051,8 +35455,8 @@
    }
   },
   {
-   "day": 386,
-   "date": "2027-12-09",
+   "day": 406,
+   "date": "2027-12-29",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -35071,8 +35475,8 @@
    ]
   },
   {
-   "day": 387,
-   "date": "2027-12-10",
+   "day": 407,
+   "date": "2027-12-30",
    "type": "learn",
    "id": "bai-256",
    "lesson": "Bài 256",
@@ -35195,8 +35599,8 @@
    }
   },
   {
-   "day": 388,
-   "date": "2027-12-11",
+   "day": 408,
+   "date": "2027-12-31",
    "type": "learn",
    "id": "bai-257",
    "lesson": "Bài 257",
@@ -35324,8 +35728,8 @@
    }
   },
   {
-   "day": 389,
-   "date": "2027-12-12",
+   "day": 409,
+   "date": "2028-01-01",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -35344,8 +35748,8 @@
    ]
   },
   {
-   "day": 390,
-   "date": "2027-12-13",
+   "day": 410,
+   "date": "2028-01-02",
    "type": "learn",
    "id": "bai-258",
    "lesson": "Bài 258",
@@ -35468,8 +35872,8 @@
    }
   },
   {
-   "day": 391,
-   "date": "2027-12-14",
+   "day": 411,
+   "date": "2028-01-03",
    "type": "learn",
    "id": "bai-259",
    "lesson": "Bài 259",
@@ -35582,8 +35986,8 @@
    }
   },
   {
-   "day": 392,
-   "date": "2027-12-15",
+   "day": 412,
+   "date": "2028-01-04",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -35602,8 +36006,8 @@
    ]
   },
   {
-   "day": 393,
-   "date": "2027-12-16",
+   "day": 413,
+   "date": "2028-01-05",
    "type": "learn",
    "id": "bai-260",
    "lesson": "Bài 260",
@@ -35721,8 +36125,8 @@
    }
   },
   {
-   "day": 394,
-   "date": "2027-12-17",
+   "day": 414,
+   "date": "2028-01-06",
    "type": "learn",
    "id": "bai-261",
    "lesson": "Bài 261",
@@ -35835,8 +36239,8 @@
    }
   },
   {
-   "day": 395,
-   "date": "2027-12-18",
+   "day": 415,
+   "date": "2028-01-07",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -35855,8 +36259,8 @@
    ]
   },
   {
-   "day": 396,
-   "date": "2027-12-19",
+   "day": 416,
+   "date": "2028-01-08",
    "type": "learn",
    "id": "bai-262",
    "lesson": "Bài 262",
@@ -35974,8 +36378,8 @@
    }
   },
   {
-   "day": 397,
-   "date": "2027-12-20",
+   "day": 417,
+   "date": "2028-01-09",
    "type": "learn",
    "id": "bai-263",
    "lesson": "Bài 263",
@@ -36088,8 +36492,8 @@
    }
   },
   {
-   "day": 398,
-   "date": "2027-12-21",
+   "day": 418,
+   "date": "2028-01-10",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -36108,8 +36512,8 @@
    ]
   },
   {
-   "day": 399,
-   "date": "2027-12-22",
+   "day": 419,
+   "date": "2028-01-11",
    "type": "learn",
    "id": "bai-264",
    "lesson": "Bài 264",
@@ -36245,8 +36649,8 @@
    }
   },
   {
-   "day": 400,
-   "date": "2027-12-23",
+   "day": 420,
+   "date": "2028-01-12",
    "type": "learn",
    "id": "bai-265",
    "lesson": "Bài 265",
@@ -36384,8 +36788,8 @@
    }
   },
   {
-   "day": 401,
-   "date": "2027-12-24",
+   "day": 421,
+   "date": "2028-01-13",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -36404,8 +36808,8 @@
    ]
   },
   {
-   "day": 402,
-   "date": "2027-12-25",
+   "day": 422,
+   "date": "2028-01-14",
    "type": "learn",
    "id": "bai-266",
    "lesson": "Bài 266",
@@ -36543,8 +36947,8 @@
    }
   },
   {
-   "day": 403,
-   "date": "2027-12-26",
+   "day": 423,
+   "date": "2028-01-15",
    "type": "learn",
    "id": "bai-267",
    "lesson": "Bài 267",
@@ -36682,8 +37086,8 @@
    }
   },
   {
-   "day": 404,
-   "date": "2027-12-27",
+   "day": 424,
+   "date": "2028-01-16",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -36702,8 +37106,8 @@
    ]
   },
   {
-   "day": 405,
-   "date": "2027-12-28",
+   "day": 425,
+   "date": "2028-01-17",
    "type": "learn",
    "id": "bai-268",
    "lesson": "Bài 268",
@@ -36826,8 +37230,8 @@
    }
   },
   {
-   "day": 406,
-   "date": "2027-12-29",
+   "day": 426,
+   "date": "2028-01-18",
    "type": "learn",
    "id": "bai-269",
    "lesson": "Bài 269",
@@ -36945,8 +37349,8 @@
    }
   },
   {
-   "day": 407,
-   "date": "2027-12-30",
+   "day": 427,
+   "date": "2028-01-19",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -36965,8 +37369,8 @@
    ]
   },
   {
-   "day": 408,
-   "date": "2027-12-31",
+   "day": 428,
+   "date": "2028-01-20",
    "type": "learn",
    "id": "bai-270",
    "lesson": "Bài 270",
@@ -37089,8 +37493,8 @@
    }
   },
   {
-   "day": 409,
-   "date": "2028-01-01",
+   "day": 429,
+   "date": "2028-01-21",
    "type": "learn",
    "id": "bai-271",
    "lesson": "Bài 271",
@@ -37208,8 +37612,8 @@
    }
   },
   {
-   "day": 410,
-   "date": "2028-01-02",
+   "day": 430,
+   "date": "2028-01-22",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -37228,8 +37632,8 @@
    ]
   },
   {
-   "day": 411,
-   "date": "2028-01-03",
+   "day": 431,
+   "date": "2028-01-23",
    "type": "learn",
    "id": "bai-272",
    "lesson": "Bài 272",
@@ -37352,8 +37756,8 @@
    }
   },
   {
-   "day": 412,
-   "date": "2028-01-04",
+   "day": 432,
+   "date": "2028-01-24",
    "type": "learn",
    "id": "bai-273",
    "lesson": "Bài 273",
@@ -37491,8 +37895,8 @@
    }
   },
   {
-   "day": 413,
-   "date": "2028-01-05",
+   "day": 433,
+   "date": "2028-01-25",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -37511,8 +37915,8 @@
    ]
   },
   {
-   "day": 414,
-   "date": "2028-01-06",
+   "day": 434,
+   "date": "2028-01-26",
    "type": "learn",
    "id": "bai-274",
    "lesson": "Bài 274",
@@ -37650,8 +38054,8 @@
    }
   },
   {
-   "day": 415,
-   "date": "2028-01-07",
+   "day": 435,
+   "date": "2028-01-27",
    "type": "learn",
    "id": "bai-275",
    "lesson": "Bài 275",
@@ -37787,8 +38191,8 @@
    }
   },
   {
-   "day": 416,
-   "date": "2028-01-08",
+   "day": 436,
+   "date": "2028-01-28",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -37807,8 +38211,8 @@
    ]
   },
   {
-   "day": 417,
-   "date": "2028-01-09",
+   "day": 437,
+   "date": "2028-01-29",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -37824,8 +38228,8 @@
    ]
   },
   {
-   "day": 418,
-   "date": "2028-01-10",
+   "day": 438,
+   "date": "2028-01-30",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -37841,8 +38245,8 @@
    ]
   },
   {
-   "day": 419,
-   "date": "2028-01-11",
+   "day": 439,
+   "date": "2028-01-31",
    "type": "review",
    "mock": false,
    "level": 6,
@@ -37858,8 +38262,8 @@
    ]
   },
   {
-   "day": 420,
-   "date": "2028-01-12",
+   "day": 440,
+   "date": "2028-02-01",
    "type": "review",
    "mock": true,
    "level": 6,
@@ -37875,8 +38279,8 @@
    ]
   }
  ],
- "end": "2028-01-12",
- "note": "TOPIK 1–2 (19/11/2026–12/1/2027; lùi 12 ngày: ôn Bài 1–11 từ 3/12–7/12, học Bài 12 từ 8/12): từ vựng + ngữ pháp TOPIK I. TOPIK 3–6 (2027 – đầu 2028): từ vựng theo 60 bài Migii, mỗi ngày học ~17–24 từ + 0–1 mẫu ngữ pháp TOPIK II; cứ 2 ngày học thì 1 ngày ôn có luyện Viết; thi thử TOPIK II định kỳ.",
+ "end": "2028-02-01",
+ "note": "TOPIK 1–2 (19/11/2026–1/2/2027; lùi thêm 20 ngày: ôn Bài 1–11 từ 3/12–27/12, học Bài 12 từ 28/12): từ vựng + ngữ pháp TOPIK I. TOPIK 3–6 (2027 – đầu 2028): từ vựng theo 60 bài Migii, mỗi ngày học ~17–24 từ + 0–1 mẫu ngữ pháp TOPIK II; cứ 2 ngày học thì 1 ngày ôn có luyện Viết; thi thử TOPIK II định kỳ.",
  "links2": {
   "listening": "https://topik.migii.net/vi/practice/topik-ii-speaking/listening",
   "reading": "https://topik.migii.net/vi/practice/topik-ii-speaking/reading",
