@@ -1,7 +1,7 @@
 {
  "days": [
   {
-   "day": 1,
+   "id": "bai-5",
    "quote": {
     "kr": "시작이 반이다.",
     "vi": "Bắt đầu là đã xong một nửa."
@@ -34,7 +34,7 @@
    "diary": "Hôm nay là thứ mấy, ngày mấy? Tuần này bạn có kế hoạch gì? (dùng 아/어요 và số)"
   },
   {
-   "day": 2,
+   "id": "bai-6",
    "quote": {
     "kr": "천 리 길도 한 걸음부터.",
     "vi": "Đường nghìn dặm cũng bắt đầu từ một bước chân."
@@ -67,7 +67,7 @@
    "diary": "Kể lịch trình một ngày của bạn: mấy giờ dậy, đi đâu, làm gì. (dùng 에 가다, 았/었)"
   },
   {
-   "day": 3,
+   "id": "bai-7",
    "quote": {
     "kr": "티끌 모아 태산.",
     "vi": "Góp bụi thành núi – tích tiểu thành đại."
@@ -100,7 +100,7 @@
    "diary": "Cuối tuần trước bạn đã làm gì? Bạn thích làm gì vào cuối tuần? (dùng 하고, 은/는)"
   },
   {
-   "day": 4,
+   "id": "bai-8",
    "quote": {
     "kr": "싼 게 비지떡.",
     "vi": "Của rẻ là của ôi."
@@ -133,7 +133,7 @@
    "diary": "Bạn muốn mua gì? Ở đâu, bao nhiêu cái? (dùng 고 싶다, đơn vị đếm)"
   },
   {
-   "day": 5,
+   "id": "bai-9",
    "quote": {
     "kr": "금강산도 식후경.",
     "vi": "Núi Kim Cương cũng phải ăn no rồi mới ngắm – có thực mới vực được đạo."
@@ -166,7 +166,7 @@
    "diary": "Món ăn bạn thích nhất là gì? Vị thế nào? (dùng 지 않다, (으)세요)"
   },
   {
-   "day": 6,
+   "id": "bai-10",
    "quote": {
     "kr": "정들면 고향.",
     "vi": "Có tình rồi thì nơi đâu cũng là quê hương."
@@ -199,7 +199,7 @@
    "diary": "Miêu tả nhà hoặc phòng của bạn: có gì, ở đâu. (dùng 도, vị trí 앞/뒤/옆)"
   },
   {
-   "day": 7,
+   "id": "bai-11",
    "quote": {
     "kr": "가는 말이 고와야 오는 말이 곱다.",
     "vi": "Lời đi có đẹp thì lời lại mới đẹp."
@@ -232,7 +232,7 @@
    "diary": "Giới thiệu gia đình bạn, dùng kính ngữ với ông bà, bố mẹ. (께서, (으)시)"
   },
   {
-   "day": 8,
+   "id": "bai-12",
    "quote": {
     "kr": "비 온 뒤에 땅이 굳어진다.",
     "vi": "Sau cơn mưa đất càng vững – qua khó khăn sẽ mạnh mẽ hơn."
@@ -265,7 +265,7 @@
    "diary": "Hôm nay thời tiết thế nào? Ngày mai bạn sẽ làm gì? (dùng 고, (으)ㄹ 거예요)"
   },
   {
-   "day": 9,
+   "id": "bai-13",
    "quote": {
     "kr": "말 한마디로 천 냥 빚을 갚는다.",
     "vi": "Một lời nói hay trả được món nợ nghìn lạng."
@@ -298,7 +298,7 @@
    "diary": "Viết đoạn hội thoại điện thoại ngắn hẹn gặp bạn. (dùng 에게/한테, 지만)"
   },
   {
-   "day": 10,
+   "id": "bai-14",
    "quote": {
     "kr": "웃으면 복이 와요.",
     "vi": "Cười lên thì phúc sẽ đến."
@@ -331,7 +331,7 @@
    "diary": "Sinh nhật bạn ngày nào? Bạn muốn nhận quà gì? (dùng 아/어서, (으)ㄹ까요)"
   },
   {
-   "day": 11,
+   "id": "bai-15",
    "quote": {
     "kr": "배워서 남 주나?",
     "vi": "Học rồi đâu có cho ai – kiến thức là của mình."
@@ -364,7 +364,7 @@
    "diary": "Sở thích của bạn là gì? Bạn làm được/không làm được gì? (dùng (으)ㄹ 수 있다, 못)"
   },
   {
-   "day": 12,
+   "id": "bai-16",
    "quote": {
     "kr": "급할수록 돌아가라.",
     "vi": "Càng vội càng nên đi chậm – dục tốc bất đạt."
@@ -397,14 +397,14 @@
    "diary": "Bạn đi học/đi làm bằng phương tiện gì, mất bao lâu? (dùng 에서~까지, (으)로)"
   },
   {
-   "day": 13,
+   "after": "bai-16",
    "quote": {
     "kr": "고생 끝에 낙이 온다.",
     "vi": "Hết khổ rồi sướng sẽ đến – khổ tận cam lai."
    },
    "pron": {
     "title": "Ôn tập phát âm",
-    "rule": "Đọc to lại các ví dụ của 12 ngày trước, chú ý nối âm, căng hóa, mũi hóa.",
+    "rule": "Đọc to lại các ví dụ phát âm của những ngày trước, chú ý nối âm, căng hóa, mũi hóa.",
     "examples": [
      "학생이에요 → [학쌩이에요]",
      "읽는 → [잉는]",
@@ -427,10 +427,10 @@
    ],
    "culture": "Ngày ôn tập! Người Hàn tin rằng ăn bánh 찹쌀떡 (bánh nếp) trước kỳ thi sẽ giúp kiến thức 'dính' vào đầu và thi đỗ.",
    "tip": "Ngày thi thử: làm đúng giờ, không tra từ, tô đáp án như thi thật. Sau đó ghi lại các dạng câu sai nhiều nhất.",
-   "diary": "Viết về 12 ngày học vừa qua: điều gì khó nhất, điều gì thích nhất?"
+   "diary": "Viết về thời gian học vừa qua: điều gì khó nhất, điều gì bạn thích nhất?"
   },
   {
-   "day": 14,
+   "id": "bai-17",
    "quote": {
     "kr": "첫술에 배부르랴.",
     "vi": "Thìa cơm đầu sao no ngay được – thành công cần thời gian."
@@ -463,7 +463,7 @@
    "diary": "Giới thiệu bản thân như lần đầu gặp một người Hàn. (dùng 의, (으)러 가다)"
   },
   {
-   "day": 15,
+   "id": "bai-18",
    "quote": {
     "kr": "시간은 금이다.",
     "vi": "Thời gian là vàng bạc."
@@ -496,6 +496,7 @@
    "diary": "Bạn có hẹn với ai tuần này? Khi nào, ở đâu? (dùng (으)ㄹ 때, 아/어 주다)"
   },
   {
+   "after": "bai-18",
    "quote": {
     "kr": "세 살 버릇 여든까지 간다.",
     "vi": "Thói quen lúc ba tuổi theo đến tám mươi – tập thói quen tốt từ hôm nay."
@@ -523,12 +524,12 @@
      "Hẹn gặp lại lần sau."
     ]
    ],
-   "culture": "Ngày ôn tập đầu tiên của TOPIK 2! Ôn lại bài trong vòng 1–2 ngày sau khi học giúp nhớ lâu hơn hẳn so với học bài mới liên tục.",
+   "culture": "Người Hàn hay chào 오랜만이에요 khi lâu ngày gặp lại, rồi hỏi 요즘 어떻게 지내요? để mở đầu câu chuyện.",
    "tip": "Ngày ôn không cần làm lại cả bài: chỉ làm lại những câu sai và đọc to câu ví dụ của từ hay quên.",
-   "diary": "Viết 4 câu về một cuộc hẹn gần đây với bạn bè hoặc người thân. (dùng (으)러 가다, (으)ㄹ 때, 아/어 주다)",
-   "day": 16
+   "diary": "Viết 4 câu về một cuộc hẹn gần đây với bạn bè hoặc người thân. (dùng (으)러 가다, (으)ㄹ 때, 아/어 주다)"
   },
   {
+   "id": "bai-19",
    "quote": {
     "kr": "아는 길도 물어 가라.",
     "vi": "Đường quen cũng nên hỏi lại – cẩn thận chẳng bao giờ thừa."
@@ -558,11 +559,10 @@
    ],
    "culture": "Câu '언제 밥 한번 먹자' (bữa nào đi ăn nhé) thường chỉ là câu xã giao của người Hàn, chưa phải một lời hẹn thật.",
    "tip": "Nghe câu 1~4: nếu câu hỏi dạng có/không (네/아니요), đáp án đúng thường lặp lại đúng động từ trong câu hỏi.",
-   "diary": "Hẹn một người bạn đi chơi cuối tuần: khi nào, ở đâu, chỉ đi với ai? (dùng 만, (으)ㄹ 때)",
-   "day": 17
+   "diary": "Hẹn một người bạn đi chơi cuối tuần: khi nào, ở đâu, chỉ đi với ai? (dùng 만, (으)ㄹ 때)"
   },
   {
-   "day": 18,
+   "id": "bai-20",
    "quote": {
     "kr": "백지장도 맞들면 낫다.",
     "vi": "Tờ giấy mỏng cũng nên hai người cùng nâng – đồng lòng thì dễ."
@@ -595,6 +595,7 @@
    "diary": "Kể về lần mua sắm gần nhất. (dùng (으)니까, 아/어도 되다)"
   },
   {
+   "after": "bai-20",
    "quote": {
     "kr": "가랑비에 옷 젖는 줄 모른다.",
     "vi": "Mưa phùn ướt áo lúc nào không hay – học từng chút rồi sẽ thấm."
@@ -623,11 +624,11 @@
     ]
    ],
    "culture": "Trước kỳ thi, người Hàn kiêng ăn canh rong biển 미역국 vì nó trơn, sợ 'trượt' (미끄러지다) như trượt thi.",
-   "tip": "Thi thử lần 2: ghi số câu đúng của Nghe và Đọc để so với lần 1 (1/12).",
-   "diary": "Hôm nay thi thử thế nào? Phần nào khó nhất? (dùng (으)니까, 지 말다)",
-   "day": 19
+   "tip": "Ngày thi thử: ghi số câu đúng của phần Nghe và phần Đọc để so với lần thi thử trước.",
+   "diary": "Hôm nay thi thử thế nào? Phần nào khó nhất? (dùng (으)니까, 지 말다)"
   },
   {
+   "id": "bai-21",
    "quote": {
     "kr": "돌다리도 두들겨 보고 건너라.",
     "vi": "Cầu đá cũng gõ thử rồi mới qua – cẩn tắc vô áy náy."
@@ -657,11 +658,10 @@
    ],
    "culture": "Ở chợ truyền thống như Namdaemun, Dongdaemun có thể mặc cả nhẹ; còn siêu thị và cửa hàng tiện lợi thì giá cố định.",
    "tip": "Đọc câu 34~39 (điền chỗ trống): nhìn tiểu từ và đuôi câu quanh chỗ trống trước, rồi mới đọc 4 đáp án.",
-   "diary": "Kể lần đi mua quần áo hoặc giày gần nhất: mua gì, mấy 벌/켤레, có được mặc thử không? (dùng 아/어도 되다)",
-   "day": 20
+   "diary": "Kể lần đi mua quần áo hoặc giày gần nhất: mua gì, mấy 벌/켤레, có được mặc thử không? (dùng 아/어도 되다)"
   },
   {
-   "day": 21,
+   "id": "bai-22",
    "quote": {
     "kr": "웃음은 최고의 약이다.",
     "vi": "Nụ cười là liều thuốc tốt nhất."
@@ -694,6 +694,7 @@
    "diary": "Miêu tả cơ thể khi bị cảm. (dùng 보다, định ngữ (으)ㄴ/는)"
   },
   {
+   "after": "bai-22",
    "quote": {
     "kr": "누워서 떡 먹기.",
     "vi": "Nằm ăn bánh tteok – dễ như trở bàn tay, khi đã luyện đủ."
@@ -723,11 +724,10 @@
    ],
    "culture": "Bị cảm nhẹ, người Hàn thường đến phòng khám nhỏ (의원) gần nhà thay vì bệnh viện lớn, rồi mang đơn sang nhà thuốc (약국) mua thuốc.",
    "tip": "Ôn định ngữ: A + (으)ㄴ (예쁜 옷), V + 는 (먹는 음식). Dạng này xuất hiện rất nhiều trong phần Đọc.",
-   "diary": "Tả một món đồ bạn mới mua và kể lần gần nhất bạn bị ốm. (dùng (으)ㄴ/는, 보다)",
-   "day": 22
+   "diary": "Tả một món đồ bạn mới mua và kể lần gần nhất bạn bị ốm. (dùng (으)ㄴ/는, 보다)"
   },
   {
-   "day": 23,
+   "id": "bai-23",
    "quote": {
     "kr": "병은 자랑하랬다.",
     "vi": "Có bệnh thì nên nói ra – để được mọi người giúp."
@@ -760,7 +760,7 @@
    "diary": "Khi bị ốm, bạn phải làm gì? (dùng 아/어야 하다, 마다)"
   },
   {
-   "day": 24,
+   "id": "bai-24",
    "quote": {
     "kr": "무소식이 희소식.",
     "vi": "Không có tin gì chính là tin vui."
@@ -793,6 +793,7 @@
    "diary": "Viết một tấm bưu thiếp ngắn gửi bạn. (dùng (으)면, 지 못하다)"
   },
   {
+   "after": "bai-24",
    "quote": {
     "kr": "구슬이 서 말이라도 꿰어야 보배.",
     "vi": "Ngọc nhiều đến mấy cũng phải xâu mới thành báu – học phải đem ra dùng."
@@ -822,11 +823,10 @@
    ],
    "culture": "Người Hàn thường kết thúc thư hoặc tin nhắn bằng '건강하세요' (chúc mạnh khỏe) hay '좋은 하루 보내세요' (chúc một ngày tốt lành).",
    "tip": "Từ nối 그래서, 그런데, 그러나 rất hay gặp ở câu 34~39 và câu sắp xếp 57~58. Ôn kỹ nghĩa từng từ.",
-   "diary": "Viết một tin nhắn ngắn hỏi thăm người bạn đang bị ốm. (dùng 아/어야 하다, (으)면, một từ nối)",
-   "day": 25
+   "diary": "Viết một tin nhắn ngắn hỏi thăm người bạn đang bị ốm. (dùng 아/어야 하다, (으)면, một từ nối)"
   },
   {
-   "day": 26,
+   "id": "bai-25",
    "quote": {
     "kr": "모로 가도 서울만 가면 된다.",
     "vi": "Đi lối nào cũng được, miễn là đến được Seoul – đích đến mới quan trọng."
@@ -859,6 +859,7 @@
    "diary": "Chỉ đường từ nhà bạn đến trường/công ty. (dùng 아/어서, 서수사)"
   },
   {
+   "id": "bai-26",
    "quote": {
     "kr": "콩 심은 데 콩 나고 팥 심은 데 팥 난다.",
     "vi": "Trồng đậu được đậu, trồng đỗ đỏ được đỗ đỏ – gieo gì gặt nấy."
@@ -888,10 +889,10 @@
    ],
    "culture": "Tàu điện ở Seoul có ghế màu hồng dành cho bà bầu (임산부 배려석) và ghế ưu tiên người già; người trẻ thường để trống các ghế này.",
    "tip": "Số thứ tự có hai kiểu: 첫째, 둘째, 셋째… và 첫 번째, 두 번째… Nghe kỹ ở dạng tìm địa điểm và chỉ đường.",
-   "diary": "Chỉ đường từ nhà bạn đến trường hoặc chỗ làm theo thứ tự. (dùng 첫째/둘째 hoặc 첫 번째/두 번째, 아/어서)",
-   "day": 27
+   "diary": "Chỉ đường từ nhà bạn đến trường hoặc chỗ làm theo thứ tự. (dùng 첫째/둘째 hoặc 첫 번째/두 번째, 아/어서)"
   },
   {
+   "after": "bai-26",
    "quote": {
     "kr": "작은 고추가 더 맵다.",
     "vi": "Ớt nhỏ lại cay hơn – nhỏ mà có võ."
@@ -920,12 +921,11 @@
     ]
    ],
    "culture": "Ở Hàn, lên xe buýt quẹt thẻ và xuống xe cũng quẹt thẻ lại (하차 태그) để được giảm giá khi chuyển tuyến.",
-   "tip": "Thi thử lần 3: đặt mục tiêu cao hơn lần trước. Câu nào phải đoán thì đánh dấu để xem lại sau.",
-   "diary": "Kể cách bạn đi làm hoặc đi học mỗi ngày theo thứ tự. (dùng 아/어서 trình tự, 첫째/둘째)",
-   "day": 28
+   "tip": "Ngày thi thử: đặt mục tiêu cao hơn lần trước. Câu nào phải đoán thì đánh dấu để xem lại sau.",
+   "diary": "Kể cách bạn đi làm hoặc đi học mỗi ngày theo thứ tự. (dùng 아/어서 trình tự, 첫째/둘째)"
   },
   {
-   "day": 29,
+   "id": "bai-27",
    "quote": {
     "kr": "말이 씨가 된다.",
     "vi": "Lời nói sẽ thành hạt giống – hãy nói điều tốt đẹp."
@@ -958,7 +958,7 @@
    "diary": "Bạn định làm gì trước khi đi ngủ hôm nay? (dùng 기 전에, (으)ㄹ게요)"
   },
   {
-   "day": 30,
+   "id": "bai-28",
    "quote": {
     "kr": "꿈은 이루어진다.",
     "vi": "Ước mơ sẽ thành hiện thực."
@@ -991,6 +991,7 @@
    "diary": "Kể về một bộ phim bạn đã xem. (dùng 겠, 네요, 아/어 보다)"
   },
   {
+   "after": "bai-28",
    "quote": {
     "kr": "호랑이도 제 말 하면 온다.",
     "vi": "Nhắc đến hổ thì hổ tới – nhắc Tào Tháo, Tào Tháo đến."
@@ -1020,10 +1021,10 @@
    ],
    "culture": "Người Hàn nghe máy bằng '여보세요?'. Khi gọi cho người lớn hoặc công ty, họ chào và tự giới thiệu tên trước.",
    "tip": "겠 có hai nghĩa: 'sẽ' (ý định của mình) và 'chắc là' (phỏng đoán về người/việc khác). Nhìn chủ ngữ để đoán nghĩa.",
-   "diary": "Kể một cuộc gọi gần đây và cảm nghĩ về một bộ phim bạn thích. (dùng 기 전에, (으)ㄹ게요, 네요)",
-   "day": 31
+   "diary": "Kể một cuộc gọi gần đây và cảm nghĩ về một bộ phim bạn thích. (dùng 기 전에, (으)ㄹ게요, 네요)"
   },
   {
+   "id": "bai-29",
    "quote": {
     "kr": "공든 탑이 무너지랴.",
     "vi": "Tháp xây công phu sao đổ được – công sức bỏ ra không uổng."
@@ -1053,11 +1054,10 @@
    ],
    "culture": "Rạp phim ở Hàn bán vé theo ghế chỉ định; món ăn vặt quen thuộc ở rạp là bắp rang bơ và mực khô nướng (오징어).",
    "tip": "아/어 보다 (thử làm) khác 보다 (xem): '먹어 봤어요' = đã ăn thử rồi.",
-   "diary": "Giới thiệu một bộ phim Hàn bạn từng xem và rủ bạn bè xem thử. (dùng 아/어 보다, 네요)",
-   "day": 32
+   "diary": "Giới thiệu một bộ phim Hàn bạn từng xem và rủ bạn bè xem thử. (dùng 아/어 보다, 네요)"
   },
   {
-   "day": 33,
+   "id": "bai-30",
    "quote": {
     "kr": "오늘 할 일을 내일로 미루지 말자.",
     "vi": "Việc hôm nay chớ để ngày mai."
@@ -1090,6 +1090,7 @@
    "diary": "Ngày nghỉ sắp tới bạn ước làm gì? (dùng (으)면 좋겠다, 기 위해서)"
   },
   {
+   "after": "bai-30",
    "quote": {
     "kr": "천천히 가도 멈추지만 않으면 된다.",
     "vi": "Đi chậm cũng được, miễn là đừng dừng lại."
@@ -1119,11 +1120,10 @@
    ],
    "culture": "Hai kỳ nghỉ dài nhất ở Hàn là 설날 (Tết âm lịch) và 추석 (Trung thu), mỗi dịp thường được nghỉ khoảng 3 ngày.",
    "tip": "(으)면 좋겠다 nói mong muốn 'giá mà…'; đừng nhầm với (으)면 'nếu' đã học.",
-   "diary": "Kỳ nghỉ Tết sắp tới bạn muốn làm gì? (dùng (으)면 좋겠다, (이)나, 기 위해서)",
-   "day": 34
+   "diary": "Kỳ nghỉ Tết sắp tới bạn muốn làm gì? (dùng (으)면 좋겠다, (이)나, 기 위해서)"
   },
   {
-   "day": 35,
+   "id": "bai-31",
    "quote": {
     "kr": "보기 좋은 떡이 먹기도 좋다.",
     "vi": "Bánh đẹp thì ăn cũng ngon – tốt gỗ cũng cần tốt nước sơn."
@@ -1156,7 +1156,7 @@
    "diary": "Miêu tả ngoại hình một người bạn thân. (dùng 아/어지다, 기 때문에)"
   },
   {
-   "day": 36,
+   "id": "bai-32",
    "quote": {
     "kr": "백문이 불여일견.",
     "vi": "Trăm nghe không bằng một thấy."
@@ -1189,6 +1189,7 @@
    "diary": "Bạn từng đi du lịch ở đâu? (dùng (으)ㄴ 적이 있다, 고 있다)"
   },
   {
+   "after": "bai-32",
    "quote": {
     "kr": "실패는 성공의 어머니.",
     "vi": "Thất bại là mẹ thành công."
@@ -1204,8 +1205,8 @@
    },
    "phrases": [
     [
-     "메리 크리스마스!",
-     "Giáng sinh vui vẻ!"
+     "여행 잘 다녀오세요!",
+     "Đi du lịch vui vẻ nhé!"
     ],
     [
      "한국에 가 본 적이 있어요?",
@@ -1216,13 +1217,12 @@
      "Chụp ảnh giúp tôi với."
     ]
    ],
-   "culture": "Giáng sinh (성탄절, 25/12) là ngày nghỉ lễ chính thức ở Hàn Quốc; giới trẻ thường coi đây là dịp hẹn hò hơn là lễ gia đình.",
-   "tip": "Thi thử lần 4: so với các lần trước. Phần nào chưa tăng điểm thì mấy ngày cuối tập trung luyện dạng đó trên Migii.",
-   "diary": "Tả ngoại hình một người bạn thân và kể một chuyến du lịch bạn từng đi. (dùng 아/어지다, (으)ㄴ 적이 있다, 고 있다)",
-   "day": 37
+   "culture": "Đảo Jeju (제주도) là điểm du lịch trong nước được người Hàn rất yêu thích, nổi tiếng với núi Hallasan (한라산), biển và quýt.",
+   "tip": "Ngày thi thử: so với các lần trước. Phần nào chưa tăng điểm thì tập trung luyện dạng đó trên Migii.",
+   "diary": "Tả ngoại hình một người bạn thân và kể một chuyến du lịch bạn từng đi. (dùng 아/어지다, (으)ㄴ 적이 있다, 고 있다)"
   },
   {
-   "day": 38,
+   "id": "bai-33",
    "quote": {
     "kr": "로마에 가면 로마법을 따르라.",
     "vi": "Đến Rome thì theo luật Rome – nhập gia tùy tục."
@@ -1255,7 +1255,7 @@
    "diary": "Ở thư viện/bệnh viện không được làm gì? (dùng (으)면 안 되다, (으)면서)"
   },
   {
-   "day": 39,
+   "id": "bai-34",
    "quote": {
     "kr": "우물 안 개구리가 되지 말자.",
     "vi": "Đừng làm ếch ngồi đáy giếng."
@@ -1288,6 +1288,7 @@
    "diary": "Giới thiệu thành phố quê bạn. (dùng (으)ㄹ 것 같다, (이)나)"
   },
   {
+   "after": "bai-34",
    "quote": {
     "kr": "꾸준함이 재능을 이긴다.",
     "vi": "Sự bền bỉ thắng cả tài năng."
@@ -1317,11 +1318,10 @@
    ],
    "culture": "Trên tàu điện ở Hàn, nói chuyện điện thoại to bị coi là bất lịch sự; mọi người thường để máy ở chế độ rung (진동).",
    "tip": "Bất quy tắc ㄷ, ㅂ, ㅅ, ㅎ, 르 hay ra ở câu chọn đáp án. Lập bảng 2 động từ mỗi loại và chia thử với 아/어요.",
-   "diary": "So sánh thành phố bạn đang sống với Seoul. (dùng (으)ㄹ 것 같다, (으)면 안 되다, 보다)",
-   "day": 40
+   "diary": "So sánh thành phố bạn đang sống với Seoul. (dùng (으)ㄹ 것 같다, (으)면 안 되다, 보다)"
   },
   {
-   "day": 41,
+   "id": "bai-35",
    "quote": {
     "kr": "뜻이 있는 곳에 길이 있다.",
     "vi": "Ở đâu có ý chí, ở đó có con đường."
@@ -1354,7 +1354,7 @@
    "diary": "Kế hoạch của bạn sau khi thi TOPIK. (dùng 기로 하다, (으)ㄴ 후에)"
   },
   {
-   "day": 42,
+   "id": "bai-36",
    "quote": {
     "kr": "낮말은 새가 듣고 밤말은 쥐가 듣는다.",
     "vi": "Lời ban ngày chim nghe, lời ban đêm chuột nghe – tai vách mạch rừng."
@@ -1387,7 +1387,7 @@
    "diary": "Nếu sống ở Hàn, điều gì bạn thấy lạ lẫm? (dùng (으)ㄴ/는데, 에게서)"
   },
   {
-   "day": 43,
+   "after": "bai-36",
    "quote": {
     "kr": "하늘은 스스로 돕는 자를 돕는다.",
     "vi": "Trời giúp người biết tự giúp mình."
@@ -1415,9 +1415,273 @@
      "Tôi sẽ đỗ TOPIK!"
     ]
    ],
-   "culture": "Chúc mừng công chúa về đích TOPIK 1–2 đúng ngày cuối năm! Ở Hàn có câu '수고했어, 오늘도' – hôm nay bạn cũng vất vả rồi.",
-   "tip": "Thi thử lần 2: so sánh với lần 1 để thấy công chúa đã tiến bộ bao nhiêu nhé ♛",
-   "diary": "Viết thư gửi chính mình sau hơn 40 ngày học: bạn đã tiến bộ thế nào, năm mới muốn học tiếp gì?"
+   "culture": "Chúc mừng công chúa về đích TOPIK 1–2! Ở Hàn có câu '수고했어, 오늘도' – hôm nay bạn cũng vất vả rồi.",
+   "tip": "Thi thử chặng cuối TOPIK I: so với những lần trước để thấy công chúa đã tiến bộ bao nhiêu nhé ♛",
+   "diary": "Viết thư gửi chính mình sau chặng TOPIK 1–2: bạn đã tiến bộ thế nào, sắp tới muốn học tiếp gì?",
+   "once": true
   }
+ ],
+ "basics": [
+  {
+   "review": "1-4",
+   "quote": {
+    "kr": "오늘 걷지 않으면 내일은 뛰어야 한다.",
+    "vi": "Hôm nay không bước thì ngày mai phải chạy."
+   },
+   "pron": {
+    "title": "Ôn: đuôi 입니다 / 입니까",
+    "rule": "ㅂ đứng trước ㄴ đọc thành ㅁ, nên 입니다 đọc là [임니다], 입니까 đọc là [임니까].",
+    "examples": [
+     "학생입니다 → [학쌩임니다]",
+     "무엇입니까 → [무어심니까]",
+     "있습니다 → [읻씀니다]"
+    ]
+   },
+   "phrases": [
+    [
+     "저는 베트남 사람입니다.",
+     "Tôi là người Việt Nam."
+    ],
+    [
+     "이것은 무엇입니까?",
+     "Cái này là cái gì?"
+    ],
+    [
+     "여기는 학교입니다.",
+     "Đây là trường học."
+    ]
+   ],
+   "culture": "Khi tự giới thiệu, người Hàn nói họ trước, tên sau, giống tiếng Việt. Gọi người khác lịch sự thì thêm 씨 sau tên, ví dụ 민수 씨.",
+   "tip": "Đuôi 입니다/습니다 (trang trọng) và 이에요/예요 (thân mật) cùng nghĩa. Đề thi trộn cả hai, nên đọc quen cả hai kiểu.",
+   "diary": "Giới thiệu bản thân và 2 đồ vật quanh bạn. (dùng 입니다, 이/가 있습니다, 이/가 아닙니다)"
+  },
+  {
+   "review": "5-7",
+   "quote": {
+    "kr": "시작보다 중요한 것은 계속하는 것이다.",
+    "vi": "Quan trọng hơn bắt đầu là tiếp tục."
+   },
+   "pron": {
+    "title": "Ôn: số đếm + danh từ đơn vị",
+    "rule": "하나, 둘, 셋, 넷, 스물 đổi thành 한, 두, 세, 네, 스무 khi đứng trước đơn vị đếm.",
+    "examples": [
+     "한 시 (1 giờ)",
+     "두 명 (2 người)",
+     "스무 살 (20 tuổi)"
+    ]
+   },
+   "phrases": [
+    [
+     "지금 몇 시예요?",
+     "Bây giờ là mấy giờ?"
+    ],
+    [
+     "어제 친구하고 영화를 봤어요.",
+     "Hôm qua tôi xem phim với bạn."
+    ],
+    [
+     "주말에 같이 공부합시다.",
+     "Cuối tuần cùng học nhé."
+    ]
+   ],
+   "culture": "Người Hàn đọc giờ bằng số thuần Hàn nhưng đọc phút bằng số Hán Hàn: 3:30 là 세 시 삼십 분, hoặc 세 시 반.",
+   "tip": "Nghe đề có giờ giấc: viết ngay con số ra nháp. Giờ là 한/두/세, phút là 일/이/삼.",
+   "diary": "Hôm qua bạn đã làm gì, lúc mấy giờ, với ai? (dùng 았/었, 에 가다, 하고, 안)"
+  },
+  {
+   "review": "8-9",
+   "quote": {
+    "kr": "낙숫물이 댓돌을 뚫는다.",
+    "vi": "Nước chảy đá mòn."
+   },
+   "pron": {
+    "title": "Ôn: 고 싶다, 지 않다",
+    "rule": "ㅍ/ㅂ trước ㄷ hoặc ㅅ làm âm sau căng lên; ㅎ gặp ㄷ/ㅈ/ㄱ thì bật hơi.",
+    "examples": [
+     "싶다 → [십따]",
+     "많다 → [만타]",
+     "않고 → [안코]"
+    ]
+   },
+   "phrases": [
+    [
+     "비빔밥을 먹고 싶어요.",
+     "Tôi muốn ăn bibimbap."
+    ],
+    [
+     "이 옷은 비싸지 않아요.",
+     "Cái áo này không đắt."
+    ],
+    [
+     "이쪽으로 오세요.",
+     "Mời đi lối này."
+    ]
+   ],
+   "culture": "Trong quán ăn Hàn, thìa và đũa hay được để trong ngăn kéo cạnh bàn, còn nước thường là tự phục vụ (물은 셀프).",
+   "tip": "안 + động từ và động từ + 지 않다 cùng nghĩa 'không'. Câu chọn nghĩa giống nhau hay đổi qua lại hai mẫu này.",
+   "diary": "Bạn muốn ăn gì và mua gì cuối tuần này? (dùng 고 싶다, 지 않다, 겠)"
+  },
+  {
+   "review": "10-11",
+   "quote": {
+    "kr": "피는 물보다 진하다.",
+    "vi": "Một giọt máu đào hơn ao nước lã."
+   },
+   "pron": {
+    "title": "Ôn: kính ngữ 께서, (으)시",
+    "rule": "시 + 어요 rút gọn thành 세요; 시 + 었어요 thành 셨어요.",
+    "examples": [
+     "가시어요 → 가세요",
+     "읽으시어요 → 읽으세요",
+     "오시었어요 → 오셨어요"
+    ]
+   },
+   "phrases": [
+    [
+     "할머니께서 집에 계세요.",
+     "Bà đang ở nhà."
+    ],
+    [
+     "저도 같이 갈래요.",
+     "Tôi cũng muốn đi cùng."
+    ],
+    [
+     "부모님께서 뭐 하세요?",
+     "Bố mẹ bạn làm nghề gì?"
+    ]
+   ],
+   "culture": "Người Hàn thường nói 우리 집 (nhà chúng tôi), 우리 엄마 (mẹ chúng tôi) dù chỉ nói về nhà mình, mẹ mình.",
+   "tip": "Kính ngữ dành cho người được nhắc tới, không dùng cho chính mình. Gặp 께서 thì động từ phía sau thường có (으)시.",
+   "diary": "Kể về ông bà hoặc bố mẹ và ngôi nhà của gia đình bạn. (dùng 께서, (으)시, 도)"
+  },
+  {
+   "review": "10-11",
+   "quote": {
+    "kr": "물방울이 모여 바다가 된다.",
+    "vi": "Từng giọt nước góp lại thành biển."
+   },
+   "pron": {
+    "title": "Ôn: rụng ㄹ (ㄹ 탈락)",
+    "rule": "Gốc động từ có ㄹ gặp ㄴ, ㅂ, ㅅ thì ㄹ biến mất.",
+    "examples": [
+     "살다 → 사세요",
+     "만들다 → 만드세요",
+     "알다 → 압니다"
+    ]
+   },
+   "phrases": [
+    [
+     "어디에 사세요?",
+     "Bạn sống ở đâu?"
+    ],
+    [
+     "우리 집은 학교 옆에 있어요.",
+     "Nhà tôi ở cạnh trường học."
+    ],
+    [
+     "동생이 두 명 있어요.",
+     "Tôi có hai em."
+    ]
+   ],
+   "culture": "Khi được mời đến nhà lần đầu (집들이, tân gia), người Hàn hay tặng giấy vệ sinh hoặc bột giặt, chúc chủ nhà mọi việc suôn sẻ, phát đạt.",
+   "tip": "Gặp 사세요 hãy đoán theo ngữ cảnh: có thể từ 살다 (sống) hoặc 사다 (mua).",
+   "diary": "Tả phòng của bạn và một người trong gia đình. (dùng 도, vị trí 앞/뒤/옆, (으)시)"
+  },
+  {
+   "review": "1-11",
+   "quote": {
+    "kr": "반복은 배신하지 않는다.",
+    "vi": "Sự lặp lại không bao giờ phản bội bạn."
+   },
+   "pron": {
+    "title": "Shadowing: đọc đuổi 5 câu",
+    "rule": "Bấm nghe, rồi nói theo ngay khi câu còn đang phát. Mỗi câu 3 lần.",
+    "examples": [
+     "안녕하세요? 저는 학생이에요.",
+     "오늘은 날씨가 좋아요.",
+     "주말에 뭐 하고 싶어요?"
+    ]
+   },
+   "phrases": [
+    [
+     "다시 한번 해 볼게요.",
+     "Tôi sẽ thử lại lần nữa."
+    ],
+    [
+     "이제 알겠어요!",
+     "Giờ tôi hiểu rồi!"
+    ],
+    [
+     "조금 쉬고 싶어요.",
+     "Tôi muốn nghỉ một chút."
+    ]
+   ],
+   "culture": "수고했어요 là lời khen ai đó đã vất vả. Với người lớn tuổi hơn hoặc cấp trên, nên nói 감사합니다 hoặc 고생 많으셨습니다.",
+   "tip": "Tổng ôn hiệu quả nhất là tự nhớ lại trước rồi mới mở đáp án. Che nghĩa tiếng Việt và thử nói nghĩa của từng từ nhé.",
+   "diary": "Kể một ngày của bạn từ sáng tới tối. (dùng 아/어요, 에 가다, 고 싶다, 하고)"
+  },
+  {
+   "review": "1-11",
+   "quote": {
+    "kr": "어제보다 나은 오늘.",
+    "vi": "Hôm nay tốt hơn hôm qua."
+   },
+   "pron": {
+    "title": "Tổng ôn: nối âm trong câu",
+    "rule": "Patchim gặp ㅇ thì đọc nối sang âm sau, kể cả giữa hai từ nói liền nhau.",
+    "examples": [
+     "집에 가요 → [지베 가요]",
+     "밥을 먹어요 → [바블 머거요]",
+     "옷이 예뻐요 → [오시 예뻐요]"
+    ]
+   },
+   "phrases": [
+    [
+     "한국어 공부가 재미있어요.",
+     "Học tiếng Hàn rất vui."
+    ],
+    [
+     "내일부터 새 단원을 배워요.",
+     "Từ mai tôi học bài mới."
+    ],
+    [
+     "같이 화이팅해요!",
+     "Cùng cố lên nhé!"
+    ]
+   ],
+   "culture": "화이팅 (hoặc 파이팅) là lời cổ vũ quen thuộc của người Hàn, thường đi kèm động tác nắm tay giơ lên.",
+   "tip": "Trước khi sang bài mới, xem lại danh sách Từ hay sai. Làm đúng 2 lần liên tiếp là từ rời khỏi danh sách.",
+   "diary": "Bạn nhớ nhất điều gì trong Bài 1–11? Sắp tới muốn học thêm gì? (dùng 고 싶다, 았/었, 겠)"
+  }
+ ],
+ "culture": [
+  "Chữ Hangul được vua Sejong (세종대왕) cho sáng tạo vào thế kỷ 15 để người dân dễ học chữ. Ngày Hangul (한글날) là 9/10.",
+  "Khi rót rượu cho người lớn tuổi, người Hàn dùng hai tay. Khi uống, người nhỏ tuổi thường quay mặt sang bên.",
+  "Người Hàn đưa và nhận đồ bằng hai tay với người lớn tuổi hơn, kể cả danh thiếp hay tiền.",
+  "Phòng tắm hơi 찜질방 có khu nghỉ chung, nơi mọi người ăn trứng nướng và uống nước gạo ngọt 식혜.",
+  "Mùa đông, nhiều gia đình Hàn cùng muối kimchi cho cả mùa. Hoạt động này gọi là 김장.",
+  "Tiệc thôi nôi (돌잔치) có nghi thức 돌잡이: em bé chọn một đồ vật và mọi người đoán tương lai của bé.",
+  "Hanbok (한복) là trang phục truyền thống, nay thường mặc vào ngày lễ hoặc đám cưới. Khách mặc hanbok được vào cổng cung Gyeongbokgung miễn phí.",
+  "Cửa hàng tiện lợi (편의점) ở Hàn có chỗ ngồi ăn mì, hâm cơm hộp và mở cửa rất khuya.",
+  "Người Hàn hay hỏi 밥 먹었어요? (ăn cơm chưa?) như một lời quan tâm, không nhất thiết là mời ăn.",
+  "Rác ở Hàn phải phân loại kỹ và rác thường phải bỏ vào túi quy định (종량제 봉투) mua ở cửa hàng.",
+  "Trong công ty Hàn, người ta gọi nhau bằng chức danh, ví dụ 김 과장님, thay vì chỉ gọi tên.",
+  "Món gà rán và bia (치맥) là từ ghép của 치킨 và 맥주, rất quen thuộc khi xem bóng đá hoặc đi dã ngoại sông Hàn."
+ ],
+ "tips2": [
+  "TOPIK II có 3 phần, tổng 300 điểm: Nghe 50 câu (60 phút), Viết 4 câu (50 phút), Đọc 50 câu (70 phút).",
+  "Mốc điểm TOPIK II: cấp 3 từ 120, cấp 4 từ 150, cấp 5 từ 190, cấp 6 từ 230 điểm trên 300.",
+  "Nghe câu 1–20 chỉ phát một lần, câu 21–50 phát hai lần. Hãy đọc trước đáp án trong lúc chờ.",
+  "Viết câu 51–52 mỗi câu 10 điểm. Nhìn câu trước và sau chỗ trống để chọn đúng đuôi câu và mẫu ngữ pháp.",
+  "Viết câu 53 (30 điểm) mô tả biểu đồ trong 200–300 chữ. Chỉ viết theo số liệu cho sẵn, không thêm ý kiến riêng.",
+  "Viết câu 54 (50 điểm) dài 600–700 chữ. Dành vài phút lập dàn ý mở – thân – kết trước khi viết.",
+  "Bài viết câu 53 và 54 dùng văn viết với đuôi -(느)ㄴ다/다, không dùng 아/어요 hoặc 습니다.",
+  "Đọc câu 1–4 kiểm tra ngữ pháp: học mẫu theo nhóm nghĩa (lý do, mục đích, nhượng bộ) để chọn nhanh.",
+  "Đọc câu 13–15 (sắp xếp câu): câu mở đầu thường không có từ nối hoặc từ chỉ định như 이, 그, 이러한.",
+  "Đọc câu 25–27 là tiêu đề báo: chú ý từ tượng hình và động từ Hán Hàn rút gọn, chúng quyết định ý khen hay chê.",
+  "Phần Đọc khó dần về cuối. Nếu một câu mất quá 2 phút, đánh dấu rồi làm tiếp, còn giờ thì quay lại.",
+  "Với câu hỏi ý chính (중심 생각), để ý câu sau 하지만, 그러나, 따라서. Ý chính hay nằm ở đó.",
+  "Gặp từ lạ trong bài dài, hãy tìm gốc Hán Hàn quen thuộc. Ví dụ 학 (học) có trong 학교, 학습, 과학, 입학.",
+  "Khi nghe tin tức hoặc phỏng vấn, ghi nhanh: ai nói, về việc gì, thái độ đồng ý hay phản đối."
  ]
 }

@@ -5,26 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Học tiếng Hàn mỗi ngày</title>
 <meta name="description" content="Sổ học tiếng Hàn theo từng ngày: từ vựng, ngữ pháp và bài tập.">
-<meta name="theme-color" content="#FFF6F8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1E1420" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFF4F9">
+<script>
+/* chọn sáng/tối trước khi vẽ trang để không bị nháy */
+window.applyTheme = t => { document.documentElement.dataset.theme = t; document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#1F1424' : '#FFF4F9'; };
+(() => { let t = null; try { t = JSON.parse(localStorage.getItem('kr.theme')); } catch {} const m = matchMedia('(prefers-color-scheme: dark)');
+  applyTheme(t || (m.matches ? 'dark' : 'light')); if (!t) m.addEventListener('change', e => { if (!localStorage.getItem('kr.theme')) applyTheme(e.matches ? 'dark' : 'light'); }); })();
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E58FB4'/%3E%3Cpath d='M12 46 10 20l12 10 10-16 10 16 12-10-2 26z' fill='%23FBE3A0' stroke='%23B8862F' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&family=Dancing+Script:wght@600;700&family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261229">
 </head>
 <body>
-<header class="top">
+<header class="top"><div class="top-in">
   <a class="brand" href="#/"><svg class="crown" viewBox="0 0 48 36" aria-hidden="true"><path d="M4 30 2 8l12 10L24 2l10 16L46 8l-2 22z" fill="url(#cg)" stroke="#B8862F" stroke-width="1.5" stroke-linejoin="round"/><circle cx="2" cy="8" r="2.6" fill="#F6C1D5"/><circle cx="24" cy="2.5" r="2.8" fill="#F6C1D5"/><circle cx="46" cy="8" r="2.6" fill="#F6C1D5"/><rect x="4" y="29" width="40" height="5" rx="2" fill="#E9C46A" stroke="#B8862F" stroke-width="1.2"/><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3A0"/><stop offset="1" stop-color="#E2B24F"/></linearGradient></defs></svg><span>Học tiếng Hàn</span><span class="brand-ko" lang="ko">공주의 한국어</span></a>
-</header>
+  <button class="icon-btn" id="theme" type="button" aria-label="Đổi giao diện sáng hoặc tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+</div></header>
 <main id="app" tabindex="-1"><p class="loading">Đang tải bài học…</p></main>
 <nav class="bottom" aria-label="Điều hướng chính">
-  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg>Bài học</a>
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg>Hôm nay</a>
   <a href="#/on-tap" data-nav="review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 1-7.4 5M4 4v5h5"/></svg>Ôn tập</a>
   <a href="#/so-tay" data-nav="notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a1 1 0 0 1 1 1v16l-3-2-3 2-3-2-3 2V4a1 1 0 0 1 1-1zM9 8h6M9 12h6"/></svg>Sổ tay</a>
   <a href="#/nop-bai" data-nav="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nộp bài<span class="badge" id="submitBadge" hidden></span></a>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js"></script>
+<script src="app.js?v=20261229"></script>
 </body>
 </html>
